@@ -1,6 +1,6 @@
 import type { Quote } from "../types/quote";
 import { VirtueLabel } from "./VirtueLabel";
-import { Footer } from "./Footer";
+import { PageShell } from "./PageShell";
 
 function formatQuoteDate(date: string) {
   const [year, month, day] = date.split("-").map(Number);
@@ -20,8 +20,10 @@ export function QuotePage({ quote }: { quote: Quote }) {
   const quoteDate = formatQuoteDate(quote.date);
 
   return (
-    <div className="min-h-screen bg-bg font-sans flex flex-col">
-      <main className="flex-1 flex flex-col items-center justify-center p-8 text-center">
+    <PageShell centered>
+      <div className="flex w-full max-w-[680px] flex-col items-center">
+        <h1 className="sr-only">Memento Morning</h1>
+
         {quoteDate && (
           <time
             dateTime={quote.date}
@@ -44,9 +46,7 @@ export function QuotePage({ quote }: { quote: Quote }) {
         <p className="text-[0.95rem] text-reflection mt-12 font-light tracking-wide">
           {quote.reflection}
         </p>
-      </main>
-
-      <Footer />
-    </div>
+      </div>
+    </PageShell>
   );
 }

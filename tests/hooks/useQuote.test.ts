@@ -4,21 +4,36 @@ import { useQuote } from "../../src/hooks/useQuote";
 
 vi.mock("../../src/lib/supabase", () => {
   const mockRpc = vi.fn();
+  const state = {
+    supabase: { rpc: mockRpc } as { rpc: typeof mockRpc } | null,
+  };
   return {
-    supabase: { rpc: mockRpc },
+    get supabase() {
+      return state.supabase;
+    },
     __mockRpc: mockRpc,
+    __setSupabase: (supabase: typeof state.supabase) => {
+      state.supabase = supabase;
+    },
   };
 });
 
-import { __mockRpc } from "../../src/lib/supabase";
+import { __mockRpc, __setSupabase } from "../../src/lib/supabase";
 
 function mockSupabaseResponse(data: unknown, error: unknown = null) {
   (__mockRpc as ReturnType<typeof vi.fn>).mockResolvedValue({ data, error });
 }
 
+function setSupabase(supabase: { rpc: typeof __mockRpc } | null) {
+  (
+    __setSupabase as (supabase: { rpc: typeof __mockRpc } | null) => void
+  )(supabase);
+}
+
 describe("useQuote", () => {
   beforeEach(() => {
     vi.clearAllMocks();
+    setSupabase({ rpc: __mockRpc });
   });
 
   it("returns a quote for today's date", async () => {
@@ -65,5 +80,17 @@ describe("useQuote", () => {
     });
     expect(result.current.quote).toBeNull();
     expect(result.current.error).toBeNull();
+  });
+
+  it("sets an error when Supabase is not configured", async () => {
+    setSupabase(null);
+
+    const { result } = renderHook(() => useQuote());
+
+    await waitFor(() => {
+      expect(result.current.error).toBe("Supabase is not configured.");
+    });
+    expect(result.current.quote).toBeNull();
+    expect(result.current.loading).toBe(false);
   });
 });

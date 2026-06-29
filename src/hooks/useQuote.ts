@@ -9,6 +9,12 @@ export function useQuote() {
 
   useEffect(() => {
     async function fetchQuote() {
+      if (!supabase) {
+        setError("Supabase is not configured.");
+        setLoading(false);
+        return;
+      }
+
       const now = new Date();
       const month = now.getMonth() + 1;
       const day = now.getDate();

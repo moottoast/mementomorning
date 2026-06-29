@@ -2,6 +2,8 @@
 
 A quiet daily stoic practice. One quote, one moment, each morning.
 
+[Visit Memento Morning](https://mementomorning.com)
+
 Memento Morning serves a single stoic quote each day — no feeds, no archives, no accounts. You open it, you read it, you sit with it. The quote is the hero, accompanied by a reflection prompt and a subtle virtue label tying it back to one of stoicism's four cardinal virtues: wisdom, courage, justice, and temperance.
 
 ## Tech Stack
@@ -10,6 +12,18 @@ Memento Morning serves a single stoic quote each day — no feeds, no archives, 
 - **Data:** Supabase (Postgres)
 - **Icons:** Phosphor Icons (light weight)
 - **Hosting:** Vercel
+
+## Public Pages
+
+The production site includes a few crawlable foundation pages:
+
+- [Home](https://mementomorning.com/)
+- [About](https://mementomorning.com/about)
+- [What Is Memento Mori?](https://mementomorning.com/memento-mori)
+- [FAQ](https://mementomorning.com/faq)
+- [Privacy Policy](https://mementomorning.com/privacy)
+
+Canonical URLs, Open Graph metadata, structured data, route HTML files, `sitemap.xml`, and `robots.txt` are generated during the Vite build from the public route manifest in [`src/seo/routes.ts`](src/seo/routes.ts).
 
 ## Getting Started
 
@@ -63,6 +77,19 @@ If you are finishing the old-to-new name migration, use the [Rename Runbook](doc
 npx vitest run
 ```
 
+### Technical SEO Checks
+
+```bash
+npm run build
+npm run preview
+```
+
+After preview starts, verify:
+
+- `http://localhost:4173/sitemap.xml`
+- `http://localhost:4173/robots.txt`
+- Direct route loads such as `http://localhost:4173/about`
+
 ## How It Works
 
 The app determines the visitor's local date, then queries Supabase for the most recent quote matching that month and day. This allows year-over-year rotation — add quotes for 2027 and they'll automatically take priority over 2026 entries for the same dates.
@@ -83,6 +110,10 @@ Each daily entry has four fields:
 ## License
 
 This project is open source under the [MIT License](LICENSE).
+
+## Contributing
+
+Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for local setup, content guidance, and pull request expectations.
 
 ---
 

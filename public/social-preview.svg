@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Memento Morning social preview</title>
+  <desc id="desc">A calm preview image for Memento Morning with the project name and daily Stoic practice description.</desc>
+  <rect width="1200" height="630" fill="#f8f9fb"/>
+  <rect x="88" y="82" width="1024" height="466" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+  <g transform="translate(146 144)">
+    <rect width="72" height="72" rx="18" fill="#f8f9fb"/>
+    <path d="M22 17h25.312A8.438 8.438 0 0 1 55.75 25.438V56H30.438A8.438 8.438 0 0 1 22 47.562V17Z" fill="none" stroke="#475569" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M31 17v29.812A9.562 9.562 0 0 0 40.562 56" fill="none" stroke="#94a3b8" stroke-width="3.4" stroke-linecap="round"/>
+    <path d="M40 30h9.562M40 38h7.312" fill="none" stroke="#94a3b8" stroke-width="3.2" stroke-linecap="round"/>
+    <circle cx="47.8" cy="23.8" r="3" fill="#cbd5e1"/>
+  </g>
+  <text x="146" y="288" fill="#1e293b" font-family="Helvetica" font-size="72" font-weight="300" letter-spacing="0">Memento Morning</text>
+  <text x="150" y="354" fill="#475569" font-family="Helvetica" font-size="30" font-weight="300" letter-spacing="0">One Stoic quote. One reflection. Each morning.</text>
+  <line x1="150" y1="422" x2="330" y2="422" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="150" y="474" fill="#94a3b8" font-family="Helvetica" font-size="20" font-weight="400" letter-spacing="4">MEMENTOMORNING.COM</text>
+</svg>
