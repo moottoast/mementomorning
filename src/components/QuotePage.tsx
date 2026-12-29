@@ -1,52 +1,45 @@
-import type { Quote } from "../types/quote";
-import { VirtueLabel } from "./VirtueLabel";
-import { PageShell } from "./PageShell";
+import type { DailyQuote } from "../quotes/quote";
+import { Link } from "./Link";
 
 function formatQuoteDate(date: string) {
   const [year, month, day] = date.split("-").map(Number);
 
-  if (!year || !month || !day) {
-    return "";
-  }
-
   return new Intl.DateTimeFormat("en-US", {
-    weekday: "long",
     month: "long",
     day: "numeric",
   }).format(new Date(year, month - 1, day));
 }
 
-export function QuotePage({ quote }: { quote: Quote }) {
-  const quoteDate = formatQuoteDate(quote.date);
+export function QuotePage({ date, quote }: DailyQuote) {
+  const virtue = quote.virtue.charAt(0).toUpperCase() + quote.virtue.slice(1);
 
   return (
-    <PageShell centered>
-      <div className="flex w-full max-w-[680px] flex-col items-center">
+    <div className="page-margins flex min-h-svh flex-col justify-between gap-12 pb-4 pt-7 sm:pb-7 sm:pt-14">
+      <header className="flex max-w-[700px] justify-between text-[1.125rem] sm:text-[1.25rem]">
+        <p className="italic">{virtue}</p>
+        <time className="text-secondary" dateTime={date}>
+          {formatQuoteDate(date)}
+        </time>
+      </header>
+
+      <main className="max-w-[700px]">
         <h1 className="sr-only">Memento Morning</h1>
-
-        {quoteDate && (
-          <time
-            dateTime={quote.date}
-            className="mb-7 text-[0.68rem] uppercase tracking-[0.26em] text-secondary/80"
-          >
-            Today / {quoteDate}
-          </time>
-        )}
-
-        <VirtueLabel virtue={quote.virtue} />
-
-        <blockquote className="text-[1.35rem] leading-[1.65] sm:text-[1.75rem] sm:leading-[1.7] font-light max-w-[600px] text-primary tracking-tight">
-          "{quote.quote_text}"
+        <blockquote className="text-pretty text-[1.875rem] leading-[1.24] tracking-[-0.015em] sm:text-[2.875rem]">
+          {quote.text}
         </blockquote>
-
-        <p className="text-sm text-secondary mt-8 tracking-wide">
-          {quote.attribution}
+        <p className="mt-6 text-[1.125rem] text-secondary sm:mt-[1.875rem]">
+          {quote.source}
         </p>
-
-        <p className="text-[0.95rem] text-reflection mt-12 font-light tracking-wide">
-          {quote.reflection}
+        <p className="mt-9 text-balance text-[1.3125rem] italic leading-[1.45] sm:mt-12">
+          {quote.question}
         </p>
-      </div>
-    </PageShell>
+      </main>
+
+      <footer className="flex">
+        <Link className="quiet-link text-[1.0625rem]" href="/about">
+          Memento Morning
+        </Link>
+      </footer>
+    </div>
   );
 }

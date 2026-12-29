@@ -1,32 +1,28 @@
 # Deploying to Cloudflare
 
-Memento Morning runs as one Cloudflare Worker. The Worker serves the built files in `dist/` and answers `GET /api/quote?month=M&day=D` from a D1 database.
+Memento Morning runs as one Cloudflare Worker. It serves the built files in `dist/`, puts the day's quote into the home page, and answers `GET /api/quote?date=YYYY-MM-DD`.
 
 ```mermaid
 flowchart LR
-  B[Browser] -->|pages, JS, CSS| A[Static assets]
-  B -->|/api/quote| W[Worker]
-  W --> D[(D1: quotes)]
+  B[Browser] -->|home page, /api/quote| W[Worker with the quotes built in]
+  B -->|other pages, JS, CSS, font| A[Static assets]
 ```
 
-The browser never talks to the database. The API is read only, and there are no secrets or environment variables to set. Quotes are written with Wrangler, which needs a Cloudflare sign-in.
+There is no database, and there are no secrets or environment variables to set. Quotes change when the site is deployed.
 
 ## First deploy
 
 1. Sign in: `npx wrangler login`. If you use Wrangler with more than one Cloudflare account, create a [profile](https://developers.cloudflare.com/workers/wrangler/profiles/) for this one and add `--profile <name>` to every command below that uses `npx wrangler`.
-2. Create the database: `npx wrangler d1 create mementomorning`
-3. Put the `database_id` it prints in the `d1_databases` entry in `wrangler.jsonc`, and commit it. It is an identifier, not a secret.
-4. Create the table: `npm run db:migrate -- --remote`
-5. Deploy: `npm run deploy`
+2. Deploy: `npm run deploy`
 
-Wrangler prints a `workers.dev` address. Check it before touching DNS. Quotes can be loaded any time after this (see [Importing Quotes](importing-quotes.md)).
+Wrangler prints a `workers.dev` address. Check it before touching DNS.
 
 ## Moving from Vercel and Supabase
 
 The order matters, because Vercel keeps serving the live site until the last step.
 
-1. **Stop Vercel's automatic deploys** before this change is merged to `main`. In the Vercel project, go to **Settings > Git** and disconnect the repository. The current deployment stays up. If Vercel builds the new code, the quote request has nothing to answer it and visitors get the fallback quote.
-2. **Do the first deploy** above. The new database starts empty: the old Supabase quotes are not carried over. The site shows the fallback quote until new ones are imported.
+1. **Stop Vercel's automatic deploys** before this change is merged to `main`. In the Vercel project, go to **Settings > Git** and disconnect the repository. The current deployment stays up. If Vercel builds the new code, nothing there can supply the quote and visitors get the fallback.
+2. **Do the first deploy** above. The old Supabase quotes are not carried over.
 3. **Add the domain to Cloudflare.** Under **Domains**, choose **Onboard a domain** and enter `mementomorning.com`. Compare the imported records with the Route 53 hosted zone, because the scan can miss some. As of 2026-12-29 public DNS shows:
 
    | Name | Type | Value |
@@ -54,9 +50,7 @@ Connect the repository under the Worker's **Settings > Builds**:
 - **Build command:** `npm run build`
 - **Deploy command:** `npx wrangler deploy`
 
-Migrations are not part of the build. Run `npm run db:migrate -- --remote` yourself before you merge a change that needs one.
-
 ## Troubleshooting
 
-- **The Seneca fallback quote shows:** open `/api/quote?month=M&day=D`. `{"quote":null}` means there is no row for that day. A 500 means the database is missing its table or binding, and the Worker's logs say which.
-- **The site looks right but the quote is stale:** quote responses are cached for five minutes.
+- **The Seneca fallback quote shows:** the month has no file in `content/quotes/`, or the browser could not reach the site.
+- **A quote change is not live:** the change is merged but not deployed. Quote answers are also cached for five minutes.

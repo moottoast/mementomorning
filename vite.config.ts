@@ -124,6 +124,7 @@ function applyRouteHead(html: string, route: PublicRoute) {
   return html.replace("</head>", `    ${head}\n  </head>`);
 }
 
+// The home page is not here: the Worker fills it in with the day's quote.
 const staticPageComponents: Partial<Record<RouteId, ComponentType>> = {
   about: AboutPage,
   mementoMori: MementoMoriPage,
@@ -132,33 +133,6 @@ const staticPageComponents: Partial<Record<RouteId, ComponentType>> = {
 };
 
 function renderStaticRouteBody(route: PublicRoute) {
-  if (route.id === "home") {
-    return renderToString(
-      createElement(
-        PageShell,
-        {
-          centered: true,
-          children: [
-            createElement(
-              "h1",
-              { className: "sr-only", key: "heading" },
-              SITE_NAME
-            ),
-            createElement(
-              "p",
-              {
-                className: "text-secondary text-sm tracking-wide",
-                role: "status",
-                key: "status",
-              },
-              "..."
-            ),
-          ],
-        }
-      )
-    );
-  }
-
   const StaticPage = staticPageComponents[route.id];
 
   if (!StaticPage) {
@@ -222,10 +196,6 @@ function seoFoundationPlugin(): Plugin {
       await Promise.all([
         writeFile(path.join(outDir, "sitemap.xml"), renderSitemap(lastModified)),
         writeFile(path.join(outDir, "robots.txt"), renderRobotsTxt()),
-        writeFile(
-          indexPath,
-          applyPrerenderedBody(indexHtml, renderStaticRouteBody(publicRoutes[0]))
-        ),
         // Served with a 404 status for unknown paths; the app renders the message.
         writeFile(
           path.join(outDir, "404.html"),

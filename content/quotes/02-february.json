@@ -1,0 +1,176 @@
+{
+  "01": {
+    "text": "Nothing great comes into being all at once, not even a grape or a fig.",
+    "source": "Epictetus, Discourses 1.15",
+    "question": "What are you growing that needs more time than you have been giving it?",
+    "virtue": "temperance"
+  },
+  "02": {
+    "text": "It is your mind you must change, not your sky.",
+    "source": "Seneca, Letters 28.1",
+    "question": "What would you still carry with you if you went somewhere else?",
+    "virtue": "wisdom"
+  },
+  "03": {
+    "text": "Do not let the future trouble you. You will come to it, if you must, carrying the same reason you use now for the present.",
+    "source": "Marcus Aurelius, Meditations 7.8",
+    "question": "What have you handled before that you are now afraid of handling again?",
+    "virtue": "courage"
+  },
+  "04": {
+    "text": "Let us give the way we would want to receive.",
+    "source": "Seneca, On Benefits 2.1",
+    "question": "How could you make your help easier to accept?",
+    "virtue": "justice"
+  },
+  "05": {
+    "text": "Better to slip with the foot than with the tongue.",
+    "source": "Zeno of Citium, in Diogenes Laertius, Lives 7.26",
+    "question": "Which conversation today calls for slower words?",
+    "virtue": "temperance"
+  },
+  "06": {
+    "text": "It is not because things are difficult that we do not dare. It is because we do not dare that they are difficult.",
+    "source": "Seneca, Letters 104.26",
+    "question": "What would be easier if you had already started?",
+    "virtue": "courage"
+  },
+  "07": {
+    "text": "Some things are up to us, and some are not.",
+    "source": "Epictetus, Enchiridion 1",
+    "question": "Which part of today's worry is yours to act on?",
+    "virtue": "wisdom"
+  },
+  "08": {
+    "text": "The best way to defend yourself is not to become like them.",
+    "source": "Marcus Aurelius, Meditations 6.6",
+    "question": "Whose bad behavior are you at risk of copying?",
+    "virtue": "justice"
+  },
+  "09": {
+    "text": "A great part of freedom is a well-mannered stomach.",
+    "source": "Seneca, Letters 123.3",
+    "question": "Which appetite has been making your decisions for you?",
+    "virtue": "temperance"
+  },
+  "10": {
+    "text": "Remember that you are an actor in a play. Your work is to perform the part you were given, and to perform it well. Choosing it belongs to another.",
+    "source": "Epictetus, Enchiridion 17",
+    "question": "How would you play today's part if you stopped wishing for a different one?",
+    "virtue": "courage"
+  },
+  "11": {
+    "text": "Dig within. Within is the spring of the good, and it is always ready to flow if you always dig.",
+    "source": "Marcus Aurelius, Meditations 7.59",
+    "question": "When did you last sit quietly long enough to hear what you think?",
+    "virtue": "wisdom"
+  },
+  "12": {
+    "text": "Everyone who helps another has helped themselves.",
+    "source": "Seneca, Letters 81.19",
+    "question": "What small help could you offer before noon?",
+    "virtue": "justice"
+  },
+  "13": {
+    "text": "Do not live as if you had ten thousand years ahead of you. While you live, while you still can, become good.",
+    "source": "Marcus Aurelius, Meditations 4.17",
+    "question": "What good thing have you been saving for later?",
+    "virtue": "courage"
+  },
+  "14": {
+    "text": "Asked what a friend is, he said: another self.",
+    "source": "Zeno of Citium, in Diogenes Laertius, Lives 7.23",
+    "question": "Who has been another self to you, and do they know it?",
+    "virtue": "justice"
+  },
+  "15": {
+    "text": "To rule yourself is the greatest rule of all.",
+    "source": "Seneca, Letters 113.30",
+    "question": "Where do you ask of others what you have not yet asked of yourself?",
+    "virtue": "temperance"
+  },
+  "16": {
+    "text": "I have often wondered how it is that everyone loves themselves more than anyone else, yet values their own opinion of themselves less than the opinion of others.",
+    "source": "Marcus Aurelius, Meditations 12.4",
+    "question": "Whose approval could you do without today?",
+    "virtue": "wisdom"
+  },
+  "17": {
+    "text": "It is not death or pain that is to be feared, but the fear of pain or death.",
+    "source": "Epictetus, Discourses 2.1",
+    "question": "What has the fear cost you that the thing itself has not?",
+    "virtue": "courage"
+  },
+  "18": {
+    "text": "Someone will be angry with you. Answer with kindness. A quarrel falls at once when one side lets it go.",
+    "source": "Seneca, On Anger 2.34",
+    "question": "Which argument could end today if you put down your side of it?",
+    "virtue": "justice"
+  },
+  "19": {
+    "text": "Receive without conceit. Let go without a struggle.",
+    "source": "Marcus Aurelius, Meditations 8.33",
+    "question": "What are you gripping that was only ever lent to you?",
+    "virtue": "temperance"
+  },
+  "20": {
+    "text": "To a solitary man who was talking to himself, he said: you are not talking to a bad person.",
+    "source": "Cleanthes, in Diogenes Laertius, Lives 7.174",
+    "question": "How do you speak to yourself when no one else is there?",
+    "virtue": "wisdom"
+  },
+  "21": {
+    "text": "Without an opponent, courage withers.",
+    "source": "Seneca, On Providence 2.4",
+    "question": "What is pushing back on you that might be keeping you strong?",
+    "virtue": "courage"
+  },
+  "22": {
+    "text": "It is human to love even those who stumble.",
+    "source": "Marcus Aurelius, Meditations 7.22",
+    "question": "Who has let you down and still deserves your warmth?",
+    "virtue": "justice"
+  },
+  "23": {
+    "text": "When someone provokes you, know that it is your own judgment that has provoked you.",
+    "source": "Epictetus, Enchiridion 20",
+    "question": "What usually sets you off, and what do you tell yourself about it?",
+    "virtue": "temperance"
+  },
+  "24": {
+    "text": "The greatest obstacle to living is expectation, which hangs on tomorrow and loses today.",
+    "source": "Seneca, On the Shortness of Life 9.1",
+    "question": "What are you waiting for before you let yourself enjoy this day?",
+    "virtue": "wisdom"
+  },
+  "25": {
+    "text": "Do not let the picture of your whole life overwhelm you. What weighs on you is never the future or the past, but always the present.",
+    "source": "Marcus Aurelius, Meditations 8.36",
+    "question": "What does only the next hour ask of you?",
+    "virtue": "courage"
+  },
+  "26": {
+    "text": "The virtue of a human being is love of humanity, kindness, justice, doing good, and caring for one's neighbor.",
+    "source": "Musonius Rufus, Lectures 14",
+    "question": "Which neighbor have you not checked on in a while?",
+    "virtue": "justice"
+  },
+  "27": {
+    "text": "Show me someone who is not a slave. One serves lust, another greed, another ambition, and all of us serve fear.",
+    "source": "Seneca, Letters 47.17",
+    "question": "Which master would you most like to stop serving?",
+    "virtue": "temperance"
+  },
+  "28": {
+    "text": "Keep death before your eyes each day, and you will never have a petty thought or want anything too much.",
+    "source": "Epictetus, Enchiridion 21",
+    "question": "What looks petty this morning once you remember you will die?",
+    "virtue": "courage"
+  },
+  "29": {
+    "text": "Whoever has said \"I have lived\" rises each day to a gain.",
+    "source": "Seneca, Letters 12.9",
+    "question": "If this day is extra, how do you want to spend it?",
+    "virtue": "wisdom"
+  }
+}

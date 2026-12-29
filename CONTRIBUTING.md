@@ -6,7 +6,7 @@ Thanks for helping make Memento Morning quieter, clearer, and more useful.
 
 ```bash
 npm install
-npm run db:migrate
+npm run build
 npm run dev:api   # in one terminal
 npm run dev       # in another
 ```

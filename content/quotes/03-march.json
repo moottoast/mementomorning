@@ -1,0 +1,188 @@
+{
+  "01": {
+    "text": "No more talk about what a good person is like. Just be one.",
+    "source": "Marcus Aurelius, Meditations 10.16",
+    "question": "What could you do today instead of talking about it?",
+    "virtue": "courage"
+  },
+  "02": {
+    "text": "The road is long by way of rules, but short and sure by way of examples.",
+    "source": "Seneca, Letters 6.5",
+    "question": "Whose example has taught you more than their advice?",
+    "virtue": "wisdom"
+  },
+  "03": {
+    "text": "Sheep do not bring their fodder to the shepherd to show how much they have eaten. They digest it, and what they show is wool and milk.",
+    "source": "Epictetus, Enchiridion 46",
+    "question": "What have you learned that people could see without your saying it?",
+    "virtue": "temperance"
+  },
+  "04": {
+    "text": "Be like a vine that has borne its grapes and asks for nothing more once it has given its fruit.",
+    "source": "Marcus Aurelius, Meditations 5.6",
+    "question": "What good could you do today and never mention?",
+    "virtue": "justice"
+  },
+  "05": {
+    "text": "To live, Lucilius, is to be a soldier.",
+    "source": "Seneca, Letters 96.5",
+    "question": "What post are you being asked to hold right now?",
+    "virtue": "courage"
+  },
+  "06": {
+    "text": "There is nothing we are so short of as time.",
+    "source": "Zeno of Citium, in Diogenes Laertius, Lives 7.23",
+    "question": "What took time from you yesterday without asking?",
+    "virtue": "wisdom"
+  },
+  "07": {
+    "text": "Which of your faults did you heal today? Which failing did you resist? In what way are you better?",
+    "source": "Seneca, On Anger 3.36",
+    "question": "How will you answer these three questions tonight?",
+    "virtue": "temperance"
+  },
+  "08": {
+    "text": "Fit yourself to the life you have been given, and love the people you have been given it with. Truly love them.",
+    "source": "Marcus Aurelius, Meditations 6.39",
+    "question": "Who shares your days that you have stopped really seeing?",
+    "virtue": "justice"
+  },
+  "09": {
+    "text": "If I had followed the crowd, I would not have studied philosophy.",
+    "source": "Chrysippus, in Diogenes Laertius, Lives 7.182",
+    "question": "Where would you choose differently if no one else were choosing?",
+    "virtue": "courage"
+  },
+  "10": {
+    "text": "Life is like a play. What matters is not how long it runs, but how well it is acted.",
+    "source": "Seneca, Letters 77.20",
+    "question": "Which scene today deserves your best?",
+    "virtue": "wisdom"
+  },
+  "11": {
+    "text": "Living happily depends on very few things.",
+    "source": "Marcus Aurelius, Meditations 7.67",
+    "question": "Which few things does your happiness really depend on?",
+    "virtue": "temperance"
+  },
+  "12": {
+    "text": "Wherever there is a human being, there is room for kindness.",
+    "source": "Seneca, On the Happy Life 24.3",
+    "question": "Which stranger will you meet today who could use some?",
+    "virtue": "justice"
+  },
+  "13": {
+    "text": "Be like the headland that the waves break against without end. It stands, and around it the raging water falls asleep.",
+    "source": "Marcus Aurelius, Meditations 4.49",
+    "question": "What could you outlast today just by staying steady?",
+    "virtue": "courage"
+  },
+  "14": {
+    "text": "First tell yourself who you want to be. Then do what you do accordingly.",
+    "source": "Epictetus, Discourses 3.23",
+    "question": "Who do you want to be in the next conversation you have?",
+    "virtue": "wisdom"
+  },
+  "15": {
+    "text": "You fear everything as if you were mortal, and want everything as if you were immortal.",
+    "source": "Seneca, On the Shortness of Life 3.4",
+    "question": "What would you stop wanting if you remembered your time is limited?",
+    "virtue": "temperance"
+  },
+  "16": {
+    "text": "Whoever does wrong wrongs themselves. Whoever is unjust is unjust to themselves, by making themselves worse.",
+    "source": "Marcus Aurelius, Meditations 9.4",
+    "question": "What did your last unfair act do to you?",
+    "virtue": "justice"
+  },
+  "17": {
+    "text": "It is not death we fear, but the thought of death.",
+    "source": "Seneca, Letters 30.17",
+    "question": "What is the thought you keep turning away from?",
+    "virtue": "courage"
+  },
+  "18": {
+    "text": "Do not ask for things to happen as you wish. Wish for them to happen as they do, and your life will flow well.",
+    "source": "Epictetus, Enchiridion 8",
+    "question": "What has already happened that you are still arguing with?",
+    "virtue": "wisdom"
+  },
+  "19": {
+    "text": "Virtue is not only something to know, but something to practice.",
+    "source": "Musonius Rufus, Lectures 6",
+    "question": "What do you know well that you have not practiced lately?",
+    "virtue": "temperance"
+  },
+  "20": {
+    "text": "Let us be gentler with one another. We are flawed people living among flawed people.",
+    "source": "Seneca, On Anger 3.26",
+    "question": "Whose flaw resembles one of your own?",
+    "virtue": "justice"
+  },
+  "21": {
+    "text": "Now that I have been shipwrecked, I have had a good voyage.",
+    "source": "Zeno of Citium, in Diogenes Laertius, Lives 7.4",
+    "question": "What loss turned out to be the start of something?",
+    "virtue": "courage"
+  },
+  "22": {
+    "text": "A sacred spirit dwells within us, the watcher and guardian of our good and bad deeds. As we treat it, so it treats us.",
+    "source": "Seneca, Letters 41.2",
+    "question": "What would your own conscience say about yesterday?",
+    "virtue": "wisdom"
+  },
+  "23": {
+    "text": "Freedom is not won by getting everything you desire, but by letting go of the desire.",
+    "source": "Epictetus, Discourses 4.1",
+    "question": "What could you stop wanting, and be freer by tonight?",
+    "virtue": "temperance"
+  },
+  "24": {
+    "text": "Let the one who gave stay silent. Let the one who received tell of it.",
+    "source": "Seneca, On Benefits 2.11",
+    "question": "Who helped you once and has never heard you say so?",
+    "virtue": "justice"
+  },
+  "25": {
+    "text": "What you cannot mend, it is best to bear.",
+    "source": "Seneca, Letters 107.9",
+    "question": "What are you still trying to fix that is asking to be borne?",
+    "virtue": "courage"
+  },
+  "26": {
+    "text": "If it is not right, do not do it. If it is not true, do not say it.",
+    "source": "Marcus Aurelius, Meditations 12.17",
+    "question": "What were you about to say that you are not sure is true?",
+    "virtue": "temperance"
+  },
+  "27": {
+    "text": "A human being is a sacred thing to another human being.",
+    "source": "Seneca, Letters 95.33",
+    "question": "Who have you been treating as an obstacle today?",
+    "virtue": "justice"
+  },
+  "28": {
+    "text": "If anyone can show me that I am thinking or acting wrongly, I will gladly change. I am after the truth, and the truth never harmed anyone.",
+    "source": "Marcus Aurelius, Meditations 6.21",
+    "question": "When did someone last change your mind, and did you thank them?",
+    "virtue": "wisdom"
+  },
+  "29": {
+    "text": "Philosophy teaches us to act, not to talk.",
+    "source": "Seneca, Letters 20.2",
+    "question": "Which of your beliefs has not yet cost you any effort?",
+    "virtue": "courage"
+  },
+  "30": {
+    "text": "Perfection of character is this: to live each day as if it were the last, without frenzy, without apathy, without pretense.",
+    "source": "Marcus Aurelius, Meditations 7.69",
+    "question": "Where are you rushing, drifting, or pretending?",
+    "virtue": "temperance"
+  },
+  "31": {
+    "text": "Whoever puts the finishing touch on their life each day never runs short of time.",
+    "source": "Seneca, Letters 101.8",
+    "question": "What would you need to finish or say today to call it complete?",
+    "virtue": "wisdom"
+  }
+}

@@ -1,5 +1,7 @@
 # Agent Prompting Guide
 
+> These prompts were written when quotes were imported from CSV files. Quotes now live in [`quotes/`](quotes) as JSON, so use the format in [CONTENT-GUIDE.md](CONTENT-GUIDE.md) where the two differ. The guide also allows original translations.
+
 Prompts for working with AI agents to develop Memento Morning quote content. Read [CONTENT-GUIDE.md](CONTENT-GUIDE.md) first for schema, quality standards, and goals.
 
 ## Critical: Authenticity and Deduplication

@@ -1,27 +1,33 @@
 # Content Development Guide
 
-This folder is the working space for building daily stoic quotes for Memento Morning. Use it to draft, review, and finalize CSV files before importing them into the database.
+The quotes are in [`quotes/`](quotes), one JSON file per month. They are built into the site, so a change goes live with the next deploy.
 
-For import instructions, see the [Importing Quotes Guide](../docs/importing-quotes.md).
+## Format
 
-## Schema
+Each file has one entry per day of the month:
 
-Each quote has these fields:
+```json
+"02": {
+  "text": "To be everywhere is to be nowhere.",
+  "source": "Seneca, Letters 2.2",
+  "question": "What one thing deserves your whole attention today?",
+  "virtue": "wisdom"
+}
+```
 
-| Field | Rules |
-|-------|-------|
-| `date` | `YYYY-MM-DD`, one quote per date |
-| `quote_text` | The stoic quote, properly attributed text |
-| `attribution` | Philosopher and source (e.g., `Marcus Aurelius, Meditations V.16`) |
-| `reflection` | A question connecting the quote to daily life |
-| `virtue` | One of: `wisdom`, `courage`, `justice`, `temperance` |
+- `source` names the author, the work and the passage.
+- `question` ends with a question mark.
+- `virtue` is `wisdom`, `courage`, `justice` or `temperance`.
 
-## File Conventions
+Entries have no year, because each quote comes back on the same date every year. February has 29 entries. Holidays that move, such as Martin Luther King Jr. Day, need a check each year.
 
-- CSV files go in this folder, named by date range: `2026-06-01_to_2026-06-30.csv`
-- Use the header row: `date,quote_text,attribution,reflection,virtue`
-- Wrap any field containing commas in double quotes
-- Do **not** include `id` or `created_at` columns
+## Adding a Month
+
+1. Add the file, such as `quotes/04-april.json`.
+2. Import it in [`src/quotes/calendar.ts`](../src/quotes/calendar.ts).
+3. Run `npm test`. It fails on a missing day, an empty field, an unknown virtue or a repeated quote.
+
+A month with no file shows the fallback quote.
 
 ## Content Goals
 
@@ -41,7 +47,15 @@ Preferred source editions:
 | Cleanthes, Zeno, Chrysippus, Hierocles, Posidonius, and other early Stoic fragments | A. A. Long and D. N. Sedley, *The Hellenistic Philosophers* (1987); Brad Inwood and Lloyd P. Gerson, *The Stoics Reader* (Hackett, 2008); Hans von Arnim/source-fragment references only with a readable modern translation | Victorian poetic translations selected only because they are easy to find online |
 | Cato the Younger | Modern translations of Plutarch's *Life of Cato the Younger* and Lucan's *Civil War*, with the ancient witness named in the attribution | Internet quotation collections attributed only to "Cato" |
 
-When using a copyrighted modern translation, work from an authorized copy or a legitimate preview available to the content producer. Keep each quote short enough for a daily quote app and cite the ancient work and passage in `attribution`; keep translator/source notes in the drafting review if needed.
+When using a copyrighted modern translation, work from an authorized copy or a legitimate preview available to the content producer. Keep each quote short enough for a daily quote app and cite the ancient work and passage in `source`; keep translator/source notes in the drafting review if needed.
+
+### Original Translations
+
+A new translation made for Memento Morning is also an approved source. It must be made from the Greek or Latin, not by rewording someone else's English version.
+
+- Check the original wording and the passage number before adding a quote.
+- Keep the meaning. Trim a passage only where the remaining sentence still says what the author said.
+- When a saying survives only in a later author, name both: `Zeno of Citium, in Diogenes Laertius, Lives 7.23`.
 
 ### Quote Voice and Recitation
 
@@ -138,22 +152,13 @@ Also consider seasonal themes — renewal in spring, endurance in winter, gratit
 
 ## Quality Checklist
 
-Before finalizing a CSV batch:
+Before finalizing a month:
 
-- [ ] Every `date` is unique and in `YYYY-MM-DD` format
-- [ ] Every `virtue` is exactly one of: `wisdom`, `courage`, `justice`, `temperance`
 - [ ] Attributions include the specific work and passage when known
-- [ ] Quote text comes from a preferred modern translation or another explicitly approved readable source
+- [ ] Quote text comes from a preferred modern translation, an original translation, or another explicitly approved readable source
 - [ ] Quotes pass the read-aloud test: clear, complete, recitable, and free of archaic diction
-- [ ] Reflections are questions (end with `?`), not statements
+- [ ] Questions are short and answerable, not statements
 - [ ] No duplicate quotes across batches
 - [ ] Philosopher mix is varied (not 90% Marcus Aurelius)
 - [ ] Virtue distribution is roughly balanced across the month
 - [ ] Holiday-adjacent dates have thematically appropriate quotes
-
-## Workflow
-
-1. **Draft** a CSV for a month or date range in this folder
-2. **Review** against the quality checklist above
-3. **Test** by importing a few rows into your local database
-4. **Import** the full batch per the [Importing Quotes Guide](../docs/importing-quotes.md)

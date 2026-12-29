@@ -11,12 +11,9 @@
     "lint": "eslint .",
     "preview": "npm run build && wrangler dev",
     "test": "vitest run",
-    "db:migrate": "wrangler d1 migrations apply DB",
-    "quotes:import": "node scripts/import-quotes.mjs",
     "deploy": "npm run build && wrangler deploy"
   },
   "dependencies": {
-    "@phosphor-icons/react": "^2.1.10",
     "react": "^19.2.5",
     "react-dom": "^19.2.5"
   },

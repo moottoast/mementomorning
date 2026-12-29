@@ -3,25 +3,18 @@ import { GITHUB_URL } from "../seo/routes";
 import { Link } from "../components/Link";
 
 function ContentPage({
-  eyebrow,
   title,
   children,
 }: {
-  eyebrow?: string;
   title: string;
   children: ReactNode;
 }) {
   return (
-    <article className="mx-auto max-w-3xl">
-      {eyebrow && (
-        <p className="mb-4 text-xs uppercase tracking-[0.24em] text-secondary">
-          {eyebrow}
-        </p>
-      )}
-      <h1 className="text-3xl font-light tracking-normal text-primary sm:text-4xl">
+    <article className="max-w-[640px]">
+      <h1 className="text-[1.875rem] leading-[1.24] tracking-[-0.015em] sm:text-[2.875rem]">
         {title}
       </h1>
-      <div className="mt-8 space-y-7 text-base leading-8 text-reflection">
+      <div className="mt-10 space-y-9 text-[1.1875rem] leading-[1.6]">
         {children}
       </div>
     </article>
@@ -37,7 +30,7 @@ function Section({
 }) {
   return (
     <section className="space-y-3">
-      <h2 className="text-xl font-normal tracking-normal text-primary">{title}</h2>
+      <h2 className="text-[1.3125rem] italic">{title}</h2>
       {children}
     </section>
   );
@@ -45,7 +38,7 @@ function Section({
 
 export function AboutPage() {
   return (
-    <ContentPage eyebrow="About" title="About Memento Morning">
+    <ContentPage title="About Memento Morning">
       <Section title="What the project is">
         <p>
           Memento Morning is a small open source web app for beginning the day
@@ -79,19 +72,19 @@ export function AboutPage() {
         </p>
         <p>
           You can start with{" "}
-          <Link className="text-primary underline-offset-4 hover:underline" href="/">
+          <Link className="underline decoration-secondary decoration-1 underline-offset-4 hover:decoration-primary" href="/">
             today&apos;s quote
           </Link>
           , read more about{" "}
           <Link
-            className="text-primary underline-offset-4 hover:underline"
+            className="underline decoration-secondary decoration-1 underline-offset-4 hover:decoration-primary"
             href="/memento-mori"
           >
             memento mori
           </Link>
           , or visit the{" "}
           <a
-            className="text-primary underline-offset-4 hover:underline"
+            className="underline decoration-secondary decoration-1 underline-offset-4 hover:decoration-primary"
             href={GITHUB_URL}
             rel="noreferrer"
             target="_blank"
@@ -107,7 +100,7 @@ export function AboutPage() {
 
 export function MementoMoriPage() {
   return (
-    <ContentPage eyebrow="Philosophy" title="What Is Memento Mori?">
+    <ContentPage title="What Is Memento Mori?">
       <Section title="Meaning">
         <p>
           Memento mori is a Latin phrase usually translated as "remember that
@@ -152,7 +145,7 @@ export function MementoMoriPage() {
         </p>
         <p>
           For practical details, see the{" "}
-          <Link className="text-primary underline-offset-4 hover:underline" href="/faq">
+          <Link className="underline decoration-secondary decoration-1 underline-offset-4 hover:decoration-primary" href="/faq">
             FAQ
           </Link>
           .
@@ -164,7 +157,7 @@ export function MementoMoriPage() {
 
 export function FaqPage() {
   return (
-    <ContentPage eyebrow="FAQ" title="Frequently Asked Questions">
+    <ContentPage title="Frequently Asked Questions">
       <Section title="What is Memento Morning?">
         <p>
           Memento Morning is a simple daily Stoic quote site. It shows one quote,
@@ -185,7 +178,7 @@ export function FaqPage() {
           way to keep attention on character, time, and the choices that are
           actually yours. The{" "}
           <Link
-            className="text-primary underline-offset-4 hover:underline"
+            className="underline decoration-secondary decoration-1 underline-offset-4 hover:decoration-primary"
             href="/memento-mori"
           >
             memento mori guide
@@ -196,9 +189,8 @@ export function FaqPage() {
 
       <Section title="How often are quotes updated?">
         <p>
-          The app looks up the quote for the visitor&apos;s current local month
-          and day. Content can be expanded over time, and newer entries can take
-          priority for the same calendar date.
+          Every day, at midnight in the visitor&apos;s own time zone. Each
+          calendar date has its own quote, so a quote comes back a year later.
         </p>
       </Section>
 
@@ -208,7 +200,7 @@ export function FaqPage() {
           fixes, accessibility improvements, and small product refinements. Start
           with the{" "}
           <a
-            className="text-primary underline-offset-4 hover:underline"
+            className="underline decoration-secondary decoration-1 underline-offset-4 hover:decoration-primary"
             href={GITHUB_URL}
             rel="noreferrer"
             target="_blank"
@@ -230,7 +222,7 @@ export function FaqPage() {
         <p>
           The source code is available at{" "}
           <a
-            className="text-primary underline-offset-4 hover:underline"
+            className="underline decoration-secondary decoration-1 underline-offset-4 hover:decoration-primary"
             href={GITHUB_URL}
             rel="noreferrer"
             target="_blank"
@@ -254,7 +246,7 @@ export function FaqPage() {
           not use cookies or follow people from site to site. There are no
           advertising pixels, accounts, or tracking cookies. Read the{" "}
           <Link
-            className="text-primary underline-offset-4 hover:underline"
+            className="underline decoration-secondary decoration-1 underline-offset-4 hover:decoration-primary"
             href="/privacy"
           >
             privacy policy
@@ -268,7 +260,7 @@ export function FaqPage() {
 
 export function PrivacyPage() {
   return (
-    <ContentPage eyebrow="Privacy" title="Privacy Policy">
+    <ContentPage title="Privacy Policy">
       <Section title="Overview">
         <p>
           Memento Morning is designed to be a quiet reading experience. The site
@@ -298,7 +290,7 @@ export function PrivacyPage() {
           Cloudflare says it does not use the data to identify or track
           individual visitors. Read more in{" "}
           <a
-            className="text-primary underline-offset-4 hover:underline"
+            className="underline decoration-secondary decoration-1 underline-offset-4 hover:decoration-primary"
             href="https://developers.cloudflare.com/speed/observatory/rum-beacon/"
             rel="noreferrer"
             target="_blank"
@@ -311,19 +303,19 @@ export function PrivacyPage() {
 
       <Section title="Services the app loads">
         <p>
-          Memento Morning loads the front-end application and the daily quote
-          from Cloudflare, which hosts the site and its database, and the Inter
-          font from Google Fonts. Those providers may process standard technical
-          information, such as IP address, browser details, request time, and the
-          requested URL, to deliver their services and maintain security.
+          Everything the site loads, including its font, comes from Cloudflare,
+          which hosts it. Cloudflare may process standard technical information,
+          such as IP address, browser details, request time, and the requested
+          URL, to deliver the site and maintain security.
         </p>
       </Section>
 
       <Section title="Local date">
         <p>
-          The app uses the visitor&apos;s browser date to request the quote for
-          the current month and day. That date is used for content selection; it
-          is not used to create an account or user profile.
+          The site uses the time zone Cloudflare estimates from the
+          visitor&apos;s connection to choose the quote for the day. If the date
+          in the browser is different, the site uses that date instead. Neither is
+          used to create an account or user profile.
         </p>
       </Section>
 
@@ -332,7 +324,7 @@ export function PrivacyPage() {
           The source code is public, so anyone can inspect how the site works.
           Visit the{" "}
           <a
-            className="text-primary underline-offset-4 hover:underline"
+            className="underline decoration-secondary decoration-1 underline-offset-4 hover:decoration-primary"
             href={GITHUB_URL}
             rel="noreferrer"
             target="_blank"

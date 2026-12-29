@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
-import { useQuote } from "./hooks/useQuote";
+import { useDailyQuote } from "./hooks/useDailyQuote";
+import type { DailyQuote } from "./quotes/quote";
 import { QuotePage } from "./components/QuotePage";
 import { PageShell } from "./components/PageShell";
 import {
@@ -26,43 +27,28 @@ function useCurrentPath() {
   return path;
 }
 
-function HomePage() {
-  const { quote, loading, error } = useQuote();
+function HomePage({ initial }: { initial: DailyQuote | null }) {
+  const daily = useDailyQuote(initial);
 
-  if (loading) {
+  if (!daily) {
     return (
-      <PageShell centered>
+      <main className="min-h-svh">
         <h1 className="sr-only">Memento Morning</h1>
-        <p className="text-secondary text-sm tracking-wide" role="status">
-          ...
-        </p>
-      </PageShell>
+      </main>
     );
   }
 
-  if (error || !quote) {
-    return (
-      <PageShell centered>
-        <h1 className="sr-only">Memento Morning</h1>
-        <p className="text-[1.75rem] leading-[1.7] font-light max-w-[600px] text-primary">
-          "Begin at once to live, and count each separate day as a separate life."
-        </p>
-        <p className="text-sm text-secondary mt-8">Seneca</p>
-      </PageShell>
-    );
-  }
-
-  return <QuotePage quote={quote} />;
+  return <QuotePage {...daily} />;
 }
 
 function NotFoundPage() {
   return (
-    <PageShell centered>
-      <div className="max-w-[600px]">
-        <h1 className="text-3xl font-light tracking-normal text-primary">
+    <PageShell>
+      <div className="max-w-[640px]">
+        <h1 className="text-[1.875rem] leading-[1.24] tracking-[-0.015em] sm:text-[2.875rem]">
           Page not found
         </h1>
-        <p className="mt-6 leading-8 text-reflection">
+        <p className="mt-8 text-[1.1875rem] leading-[1.6]">
           This page is not part of the public Memento Morning site.
         </p>
       </div>
@@ -70,14 +56,18 @@ function NotFoundPage() {
   );
 }
 
-export default function App() {
+export default function App({
+  initialQuote = null,
+}: {
+  initialQuote?: DailyQuote | null;
+}) {
   const currentPath = useCurrentPath();
   const route = getRouteByPath(currentPath) ?? publicRoutes[0];
 
   usePageMetadata(route);
 
   if (currentPath === "/") {
-    return <HomePage />;
+    return <HomePage initial={initialQuote} />;
   }
 
   if (route.id === "about") {
