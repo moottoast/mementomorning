@@ -250,8 +250,9 @@ export function FaqPage() {
 
       <Section title="Does the site track me?">
         <p>
-          The app does not include analytics, advertising pixels, accounts, or
-          custom tracking cookies. Read the{" "}
+          No. The site counts visits with Cloudflare Web Analytics, which does
+          not use cookies or follow people from site to site. There are no
+          advertising pixels, accounts, or tracking cookies. Read the{" "}
           <Link
             className="text-primary underline-offset-4 hover:underline"
             href="/privacy"
@@ -278,16 +279,40 @@ export function PrivacyPage() {
 
       <Section title="Information the app does not collect">
         <p>
-          The app does not include analytics scripts, advertising pixels,
-          newsletter forms, user accounts, or custom tracking cookies. It does
-          not intentionally collect names, email addresses, or profile data.
+          The app does not include advertising pixels, newsletter forms, user
+          accounts, or tracking cookies. It does not intentionally collect
+          names, email addresses, or profile data.
+        </p>
+      </Section>
+
+      <Section title="Anonymous analytics">
+        <p>
+          The site uses Cloudflare Web Analytics to see how many visits it
+          gets and how quickly pages load. A small script from Cloudflare reports the
+          page visited, the page that linked to it, and loading times. The
+          results are grouped by details such as country, browser, operating
+          system, and device type.
+        </p>
+        <p>
+          The script does not use cookies or store anything in the browser, and
+          Cloudflare says it does not use the data to identify or track
+          individual visitors. Read more in{" "}
+          <a
+            className="text-primary underline-offset-4 hover:underline"
+            href="https://developers.cloudflare.com/speed/observatory/rum-beacon/"
+            rel="noreferrer"
+            target="_blank"
+          >
+            Cloudflare&apos;s documentation
+          </a>
+          .
         </p>
       </Section>
 
       <Section title="Services the app loads">
         <p>
-          Memento Morning loads the front-end application from its hosting
-          provider, requests the daily quote from Supabase, and loads the Inter
+          Memento Morning loads the front-end application and the daily quote
+          from Cloudflare, which hosts the site and its database, and the Inter
           font from Google Fonts. Those providers may process standard technical
           information, such as IP address, browser details, request time, and the
           requested URL, to deliver their services and maintain security.

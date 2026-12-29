@@ -1,5 +1,4 @@
 import { useState, useEffect } from "react";
-import { supabase } from "../lib/supabase";
 import type { Quote } from "../types/quote";
 
 export function useQuote() {
@@ -9,25 +8,21 @@ export function useQuote() {
 
   useEffect(() => {
     async function fetchQuote() {
-      if (!supabase) {
-        setError("Supabase is not configured.");
-        setLoading(false);
-        return;
-      }
-
       const now = new Date();
       const month = now.getMonth() + 1;
       const day = now.getDate();
 
-      const { data, error: queryError } = await supabase.rpc(
-        "get_quote_for_date",
-        { p_month: month, p_day: day }
-      );
+      try {
+        const response = await fetch(`/api/quote?month=${month}&day=${day}`);
 
-      if (queryError) {
-        setError(queryError.message);
-      } else if (data && data.length > 0) {
-        setQuote(data[0] as Quote);
+        if (!response.ok) {
+          throw new Error(`Quote request failed (${response.status}).`);
+        }
+
+        const body = (await response.json()) as { quote: Quote | null };
+        setQuote(body.quote);
+      } catch (cause) {
+        setError(cause instanceof Error ? cause.message : "Quote request failed.");
       }
 
       setLoading(false);

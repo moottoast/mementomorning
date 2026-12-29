@@ -6,11 +6,12 @@ Thanks for helping make Memento Morning quieter, clearer, and more useful.
 
 ```bash
 npm install
-cp .env.example .env.local
-npm run dev
+npm run db:migrate
+npm run dev:api   # in one terminal
+npm run dev       # in another
 ```
 
-Add your Supabase URL and anon key to `.env.local`.
+No account or keys are needed for local development.
 
 ## Before Opening a Pull Request
 
@@ -19,7 +20,7 @@ Run the core checks:
 ```bash
 npm run lint
 npm run build
-npx vitest run
+npm test
 ```
 
 If you add a public page, add it to `src/seo/routes.ts` so canonical URLs,

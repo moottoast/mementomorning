@@ -1,6 +1,6 @@
 # Content Development Guide
 
-This folder is the working space for building daily stoic quotes for Memento Morning. Use it to draft, review, and finalize CSV files before importing them into Supabase.
+This folder is the working space for building daily stoic quotes for Memento Morning. Use it to draft, review, and finalize CSV files before importing them into the database.
 
 For import instructions, see the [Importing Quotes Guide](../docs/importing-quotes.md).
 
@@ -155,5 +155,5 @@ Before finalizing a CSV batch:
 
 1. **Draft** a CSV for a month or date range in this folder
 2. **Review** against the quality checklist above
-3. **Test** by importing a few rows via the Supabase dashboard
+3. **Test** by importing a few rows into your local database
 4. **Import** the full batch per the [Importing Quotes Guide](../docs/importing-quotes.md)

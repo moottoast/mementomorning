@@ -1,5 +1,7 @@
 # Rename Runbook: Memento Morning
 
+> Written while the site ran on Vercel and Supabase. For current hosting, see [Deploying to Cloudflare](deploying-to-cloudflare.md).
+
 Use this checklist to finish the external rename from `momentomorning` to `mementomorning` while preserving git history.
 
 ## Preserve Git History

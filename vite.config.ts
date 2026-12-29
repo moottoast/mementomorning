@@ -4,7 +4,7 @@ import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 import { execFileSync } from "node:child_process";
 import { readdirSync, statSync } from "node:fs";
-import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { createElement, type ComponentType } from "react";
 import { renderToString } from "react-dom/server";
@@ -226,25 +226,28 @@ function seoFoundationPlugin(): Plugin {
           indexPath,
           applyPrerenderedBody(indexHtml, renderStaticRouteBody(publicRoutes[0]))
         ),
+        // Served with a 404 status for unknown paths; the app renders the message.
+        writeFile(
+          path.join(outDir, "404.html"),
+          indexHtml.replace(
+            "</head>",
+            `  <meta name="robots" content="noindex" />\n  </head>`
+          )
+        ),
       ]);
 
       await Promise.all(
         publicRoutes
           .filter((route) => route.path !== "/")
           .map(async (route) => {
-            const routeDir = path.join(outDir, route.path);
             const routeHtml = applyPrerenderedBody(
               applyRouteHead(indexHtml, route),
               renderStaticRouteBody(route)
             );
-            await mkdir(routeDir, { recursive: true });
-            await Promise.all([
-              writeFile(path.join(routeDir, "index.html"), routeHtml),
-              writeFile(
-                path.join(outDir, `${route.path.replace(/^\//, "")}.html`),
-                routeHtml
-              ),
-            ]);
+            await writeFile(
+              path.join(outDir, `${route.path.replace(/^\//, "")}.html`),
+              routeHtml
+            );
           })
       );
     },
@@ -253,6 +256,8 @@ function seoFoundationPlugin(): Plugin {
 
 export default defineConfig({
   plugins: [react(), tailwindcss(), seoFoundationPlugin()],
+  // `npm run dev:api` serves the quote API on this port.
+  server: { proxy: { "/api": "http://localhost:8787" } },
   test: {
     environment: "jsdom",
     globals: true,
