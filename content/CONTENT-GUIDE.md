@@ -27,7 +27,7 @@ Entries have no year, because each quote comes back on the same date every year.
 2. Import it in [`src/quotes/calendar.ts`](../src/quotes/calendar.ts).
 3. Run `npm test`. It fails on a missing day, an empty field, an unknown virtue or a repeated quote.
 
-A month with no file shows the fallback quote.
+A month with no file, or a day missing from one, shows the fallback quote.
 
 ## Content Goals
 
