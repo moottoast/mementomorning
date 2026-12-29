@@ -23,6 +23,10 @@ describe("daysAround", () => {
     );
   });
 
+  it("covers a whole year", () => {
+    expect(days).toHaveLength(365);
+  });
+
   it("has each day's own quote and never the fallback", () => {
     for (const { date, quote } of days) {
       expect(quote).toBe(quoteFor(date));
