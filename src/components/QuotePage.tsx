@@ -1,6 +1,7 @@
 import type { Ref } from "react";
 import { formatDate, formatVirtue, type DailyQuote } from "../quotes/quote";
 import { Link } from "./Link";
+import { QuoteText } from "./QuoteText";
 
 interface QuotePageProps extends DailyQuote {
   dateRef?: Ref<HTMLButtonElement>;
@@ -25,10 +26,11 @@ export function QuotePage({
   return (
     <div
       className="page-margins flex min-h-svh flex-col justify-between gap-12 pb-4 pt-7 sm:pb-7 sm:pt-14"
+      data-view="page"
       inert={inert}
     >
       <header className="flex max-w-[700px] items-center justify-between text-[1.125rem] sm:text-[1.25rem]">
-        <p className="italic">{formatVirtue(quote.virtue)}</p>
+        <p className="italic" data-morph="virtue">{formatVirtue(quote.virtue)}</p>
         {date && (
           <button
             aria-haspopup="dialog"
@@ -40,25 +42,24 @@ export function QuotePage({
             title="See other days"
             type="button"
           >
-            <time dateTime={date}>{formatDate(date)}</time>
+            <time data-morph="date" data-morph-key={date} dateTime={date}>
+              {formatDate(date)}
+            </time>
           </button>
         )}
       </header>
 
       <main className="max-w-[700px]">
         <h1 className="sr-only">Memento Morning</h1>
-        <blockquote className="text-pretty text-[1.875rem] leading-[1.24] tracking-[-0.015em] sm:text-[2.875rem]">
-          {quote.text}
-        </blockquote>
-        <p className="mt-6 text-[1.125rem] text-secondary sm:mt-[1.875rem]">
-          {quote.source}
-        </p>
-        <p className="mt-9 text-balance text-[1.3125rem] italic leading-[1.45] sm:mt-12">
-          {quote.question}
-        </p>
+        <div data-morph="quote" data-morph-key={quote.text}>
+          <QuoteText quote={quote} />
+        </div>
       </main>
 
-      <footer className="flex max-w-[700px] items-center justify-between text-[1.0625rem]">
+      <footer
+        className="flex max-w-[700px] items-center justify-between text-[1.0625rem]"
+        data-fade
+      >
         <Link className="quiet-link" href="/about">
           Memento Morning
         </Link>

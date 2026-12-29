@@ -76,16 +76,6 @@ body {
 }
 
 /* The list of dates */
-.date-picker {
-  animation: date-picker-in 350ms ease-out;
-}
-
-@keyframes date-picker-in {
-  from {
-    opacity: 0;
-  }
-}
-
 .date-picker-days {
   mask-image: linear-gradient(
     transparent 5rem,
@@ -106,8 +96,11 @@ body {
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .date-picker {
-    animation: none;
-  }
+/* Holds the moving text while one view turns into another. See morph.ts. */
+.morph-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  overflow: hidden;
+  pointer-events: none;
 }
