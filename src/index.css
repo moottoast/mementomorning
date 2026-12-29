@@ -62,3 +62,52 @@ body {
     color: var(--color-primary);
   }
 }
+
+@utility quiet-button {
+  min-height: 2.75rem;
+  /* The larger tap area must not move the text around it. */
+  margin-block: -0.625rem;
+  color: var(--color-secondary);
+  cursor: pointer;
+
+  &:hover {
+    color: var(--color-primary);
+  }
+}
+
+/* The list of dates */
+.date-picker {
+  animation: date-picker-in 350ms ease-out;
+}
+
+@keyframes date-picker-in {
+  from {
+    opacity: 0;
+  }
+}
+
+.date-picker-days {
+  mask-image: linear-gradient(
+    transparent 5rem,
+    #000 11rem,
+    #000 calc(100% - 7rem),
+    transparent
+  );
+}
+
+.date-picker-scroller {
+  overflow-y: scroll;
+  overscroll-behavior: contain;
+  scroll-snap-type: y mandatory;
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .date-picker {
+    animation: none;
+  }
+}

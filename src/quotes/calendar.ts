@@ -1,5 +1,5 @@
-// Every quote, by month and day. Only the Worker imports this, so the browser
-// never downloads more than one quote.
+// Every quote, by month and day. The browser downloads this only when someone
+// opens the list of dates, so don't import it from the page's main code.
 import january from "../../content/quotes/01-january.json";
 import february from "../../content/quotes/02-february.json";
 import march from "../../content/quotes/03-march.json";

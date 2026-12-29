@@ -4,7 +4,7 @@ A quiet daily stoic practice. One quote, one moment, each morning.
 
 [Visit Memento Morning](https://mementomorning.com)
 
-Memento Morning serves a single stoic quote each day — no feeds, no archives, no accounts. You open it, you read it, you sit with it. The quote is the hero, accompanied by a reflection prompt and a subtle virtue label tying it back to one of stoicism's four cardinal virtues: wisdom, courage, justice, and temperance.
+Memento Morning serves a single stoic quote each day — no feeds, no streaks, no accounts. You open it, you read it, you sit with it. The quote is the hero, accompanied by a reflection prompt and a subtle virtue label tying it back to one of stoicism's four cardinal virtues: wisdom, courage, justice, and temperance.
 
 ## Tech Stack
 
@@ -77,6 +77,8 @@ After preview starts, verify:
 ## How It Works
 
 The Worker picks the quote for the visitor's date, using the time zone Cloudflare gives for the connection, and sends it with the page. In the browser, the app checks the date against the visitor's own clock and fetches another quote if they differ, or when a new day starts in an open tab.
+
+Clicking the date opens a column of days to scroll through, covering half a year each way. The browser downloads the other quotes only then. Days with no quote are left out of the column.
 
 Quotes repeat every year. A day with no quote shows a fallback from Seneca.
 
