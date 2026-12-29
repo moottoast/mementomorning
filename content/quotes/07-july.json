@@ -1,0 +1,188 @@
+{
+  "01": {
+    "text": "No athlete can bring high spirits to the match if he has never been bruised.",
+    "source": "Seneca, Letters 13.2",
+    "question": "Which old bruise gives you confidence now?",
+    "virtue": "courage"
+  },
+  "02": {
+    "text": "Nothing gets in the way of knowledge so much as conceit.",
+    "source": "Zeno of Citium, in Diogenes Laertius, Lives 7.23",
+    "question": "Where might you be wrong and not know it?",
+    "virtue": "wisdom"
+  },
+  "03": {
+    "text": "Whoever is feared is also afraid.",
+    "source": "Seneca, Letters 105.4",
+    "question": "Where have you relied on fear instead of trust?",
+    "virtue": "justice"
+  },
+  "04": {
+    "text": "Whoever wants to be free should neither want nor avoid anything that depends on others. Otherwise they are bound to be a slave.",
+    "source": "Epictetus, Enchiridion 14",
+    "question": "What would you have to stop needing in order to be free?",
+    "virtue": "temperance"
+  },
+  "05": {
+    "text": "Remember that changing your mind, and following someone who sets you right, is just as free an act.",
+    "source": "Marcus Aurelius, Meditations 8.16",
+    "question": "Whose correction would you be wise to accept?",
+    "virtue": "wisdom"
+  },
+  "06": {
+    "text": "A place does little for peace of mind. It is the mind that makes everything agreeable to itself.",
+    "source": "Seneca, Letters 55.8",
+    "question": "What would make the place you are in right now enough?",
+    "virtue": "temperance"
+  },
+  "07": {
+    "text": "If something is hard for you to master, do not suppose it is beyond human power. If it is possible and right for a human being, believe that you can reach it too.",
+    "source": "Marcus Aurelius, Meditations 6.19",
+    "question": "Whose achievement proves that yours is possible?",
+    "virtue": "courage"
+  },
+  "08": {
+    "text": "The first thing philosophy promises is fellow feeling, humanity and community.",
+    "source": "Seneca, Letters 5.4",
+    "question": "Where could you use some company in your thinking?",
+    "virtue": "justice"
+  },
+  "09": {
+    "text": "People look for places to retreat to, in the country, by the sea, in the mountains. But nowhere can you retreat to more peace or more quiet than into your own mind.",
+    "source": "Marcus Aurelius, Meditations 4.3",
+    "question": "Could you take a two-minute retreat right now?",
+    "virtue": "temperance"
+  },
+  "10": {
+    "text": "How foolish it is to map out a lifetime when we are not even masters of tomorrow.",
+    "source": "Seneca, Letters 101.4",
+    "question": "Which plan could you hold a little more loosely?",
+    "virtue": "wisdom"
+  },
+  "11": {
+    "text": "If you set your heart on philosophy, prepare at once to be laughed at.",
+    "source": "Epictetus, Enchiridion 22",
+    "question": "What would you take up if no one could laugh?",
+    "virtue": "courage"
+  },
+  "12": {
+    "text": "This is what is asked of a human being: to be of use to others. To many, if possible. If not, to a few. If not, to those closest.",
+    "source": "Seneca, On Leisure 3.5",
+    "question": "Who is close enough to help before the day is out?",
+    "virtue": "justice"
+  },
+  "13": {
+    "text": "Take away the judgment, and \"I have been harmed\" is taken away. Take away \"I have been harmed,\" and the harm is gone.",
+    "source": "Marcus Aurelius, Meditations 4.7",
+    "question": "Which old injury lives mainly in the telling?",
+    "virtue": "wisdom"
+  },
+  "14": {
+    "text": "When things are going well and just as we would like, let us work hard to avoid pride, contempt and arrogance.",
+    "source": "Cicero, On Duties 1.90",
+    "question": "What is going well, and is it going to your head?",
+    "virtue": "temperance"
+  },
+  "15": {
+    "text": "Fire tests gold, and misfortune tests the brave.",
+    "source": "Seneca, On Providence 5.9",
+    "question": "What is being tested in you right now?",
+    "virtue": "courage"
+  },
+  "16": {
+    "text": "See that you never feel toward the inhumane what they feel toward other people.",
+    "source": "Marcus Aurelius, Meditations 7.65",
+    "question": "Whose coldness are you in danger of returning?",
+    "virtue": "justice"
+  },
+  "17": {
+    "text": "People learn while they teach.",
+    "source": "Seneca, Letters 7.8",
+    "question": "What could you learn better by explaining it to someone?",
+    "virtue": "wisdom"
+  },
+  "18": {
+    "text": "First make your own mind clean, and then your plan of life.",
+    "source": "Epictetus, Discourses 3.22",
+    "question": "What needs tidying in you before you plan anything else?",
+    "virtue": "temperance"
+  },
+  "19": {
+    "text": "The road to virtue is not steep and rough, as some have thought. You reach it on level ground.",
+    "source": "Seneca, On Anger 2.13",
+    "question": "What good thing have you been making harder than it is?",
+    "virtue": "courage"
+  },
+  "20": {
+    "text": "We were born to work together, like feet, like hands, like eyelids, like the rows of upper and lower teeth.",
+    "source": "Marcus Aurelius, Meditations 2.1",
+    "question": "Who do you need to work with today, like it or not?",
+    "virtue": "justice"
+  },
+  "21": {
+    "text": "It is more humane to laugh at life than to weep over it.",
+    "source": "Seneca, On Tranquility of Mind 15.2",
+    "question": "What about this week will be funny in a year?",
+    "virtue": "wisdom"
+  },
+  "22": {
+    "text": "What do you think Heracles would have become, if there had been no lion, no hydra, no stag and no boar?",
+    "source": "Epictetus, Discourses 1.6",
+    "question": "Which of your labors has made you who you are?",
+    "virtue": "courage"
+  },
+  "23": {
+    "text": "I am speaking of virtue, not of myself, and when I attack faults, I attack my own first.",
+    "source": "Seneca, On the Happy Life 18.1",
+    "question": "Which of your own faults would you start with?",
+    "virtue": "temperance"
+  },
+  "24": {
+    "text": "A branch cut off from the branch beside it has to be cut off from the whole tree. In the same way, a person split from one other person has fallen away from the whole community.",
+    "source": "Marcus Aurelius, Meditations 11.8",
+    "question": "Which cut could you help to graft back together?",
+    "virtue": "justice"
+  },
+  "25": {
+    "text": "Philosophy shapes and builds the mind. It puts a life in order, guides what we do, and sits at the helm when the waters are uncertain.",
+    "source": "Seneca, Letters 16.3",
+    "question": "Who or what is at your helm right now?",
+    "virtue": "wisdom"
+  },
+  "26": {
+    "text": "The signs of someone making progress: they blame no one, praise no one, find fault with no one, and never speak of themselves as though they were somebody or knew something.",
+    "source": "Epictetus, Enchiridion 48",
+    "question": "Which of these signs would be hardest for you today?",
+    "virtue": "temperance"
+  },
+  "27": {
+    "text": "Nothing is so bitter that a calm mind cannot find some comfort in it.",
+    "source": "Seneca, On Tranquility of Mind 10.4",
+    "question": "What small comfort is hiding inside your current trouble?",
+    "virtue": "courage"
+  },
+  "28": {
+    "text": "As Antoninus, my city and my country is Rome. As a human being, it is the world.",
+    "source": "Marcus Aurelius, Meditations 6.44",
+    "question": "What do you owe to people you will never meet?",
+    "virtue": "justice"
+  },
+  "29": {
+    "text": "Of all people, only those who make time for wisdom are at leisure. Only they are alive.",
+    "source": "Seneca, On the Shortness of Life 14.1",
+    "question": "What will you make time for that is not urgent?",
+    "virtue": "wisdom"
+  },
+  "30": {
+    "text": "Is it possible to be free of fault already? No. But it is possible to keep striving not to do wrong.",
+    "source": "Epictetus, Discourses 4.12",
+    "question": "What would striving, rather than perfection, look like today?",
+    "virtue": "courage"
+  },
+  "31": {
+    "text": "Wipe out the impression. Check the impulse. Put out the desire. Keep your mind in its own power.",
+    "source": "Marcus Aurelius, Meditations 9.7",
+    "question": "Which of these four would help most right now?",
+    "virtue": "temperance"
+  }
+}
