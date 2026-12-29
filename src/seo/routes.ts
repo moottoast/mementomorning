@@ -53,7 +53,7 @@ export const publicRoutes = [
     path: "/privacy",
     title: "Privacy Policy | Memento Morning",
     description:
-      "Read the Memento Morning privacy policy, including what the site loads, what it does not collect, and how Cloudflare helps serve daily quotes.",
+      "Read the Memento Morning privacy policy, including what the site loads, what it does not collect, and how its cookie-free analytics work.",
     navLabel: "Privacy",
   },
 ] as const satisfies PublicRoute[];

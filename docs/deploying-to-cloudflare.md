@@ -42,7 +42,7 @@ The order matters, because Vercel keeps serving the live site until the last ste
 7. **Point `www` at the main domain.** Change the `www` record to a proxied CNAME to `mementomorning.com`, and add a redirect rule from `www` to the root domain.
 8. **Check two zone settings.**
    - Under **SSL/TLS > Edge Certificates**, turn on **Always Use HTTPS**. It is off by default.
-   - Under **Web Analytics > Manage site**, choose **Disable**. Cloudflare can add its analytics script to every page of a proxied domain, and the privacy page says the site has none.
+   - Cloudflare adds its Web Analytics script to every page of the domain. The privacy page and FAQ describe it, so update them if you turn it off under **Web Analytics > Manage site**.
 9. **Check the live site**, then leave Vercel and Supabase in place for a week before deleting them.
 
 **To roll back** after step 6, remove the custom domain from the Worker and put the Vercel A record back as **DNS only**.
