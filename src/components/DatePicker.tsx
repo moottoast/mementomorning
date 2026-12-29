@@ -34,6 +34,32 @@ function clamp(value: number, min: number, max: number) {
   return Math.min(max, Math.max(min, value));
 }
 
+/** A jump to a day further away, from a click or a key. */
+interface Jump {
+  from: number;
+  to: number;
+  fade: number;
+  opens: boolean;
+  started?: number;
+}
+
+/**
+ * Turns the dates past every day in between, but changes the quote only once,
+ * halfway, while it can't be seen.
+ */
+function jumpAt({ from, to, fade, started = 0 }: Jump, time: number) {
+  const duration = Math.min(700, 380 + 40 * Math.abs(to - from));
+  const progress = clamp((time - started) / duration, 0, 1);
+  const eased = progress * progress * (3 - 2 * progress);
+
+  return {
+    position: from + (to - from) * eased,
+    fade: progress < 0.4 ? fade * (1 - progress / 0.4) : (progress - 0.4) / 0.6,
+    quoteChanged: progress >= 0.4,
+    done: progress === 1,
+  };
+}
+
 function reducedMotion() {
   return window.matchMedia?.("(prefers-reduced-motion: reduce)").matches ?? false;
 }
@@ -70,13 +96,15 @@ export function DatePicker({ days, date, onChoose, onClose }: DatePickerProps) {
     const index = days.findIndex((day) => day.date >= date);
     return index < 0 ? days.length - 1 : index;
   });
+  // The middle day, and the day whose quote is shown. They differ in a jump.
   const [index, setIndex] = useState(startIndex);
+  const [quoteIndex, setQuoteIndex] = useState(startIndex);
   const scroller = useRef<HTMLDivElement>(null);
   const column = useRef<HTMLDivElement>(null);
   const block = useRef<HTMLDivElement>(null);
   // What is drawn. It follows the scroll position with a slight delay.
   const drawn = useRef({ position: startIndex, open: 0, fade: 1 });
-  const choosing = useRef<number | null>(null);
+  const jump = useRef<Jump | null>(null);
   const latest = useRef({ days, onChoose });
 
   const draw = useCallback(() => {
@@ -115,7 +143,7 @@ export function DatePicker({ days, date, onChoose, onClose }: DatePickerProps) {
     fit();
     window.addEventListener("resize", fit);
     return () => window.removeEventListener("resize", fit);
-  }, [draw, index]);
+  }, [draw, index, quoteIndex]);
 
   useLayoutEffect(() => {
     const element = scroller.current!;
@@ -135,13 +163,40 @@ export function DatePicker({ days, date, onChoose, onClose }: DatePickerProps) {
     function tick(time: number) {
       const state = drawn.current;
       const last = latest.current.days.length - 1;
-      const target = clamp(scroller.current!.scrollTop / DAY_HEIGHT, 0, last);
-      const before = state.position;
 
       started ??= time;
       state.open = still
         ? 1
         : 1 - (1 - clamp((time - started) / 600, 0, 1)) ** 3;
+
+      if (jump.current) {
+        const { to, opens } = jump.current;
+
+        // Jumping to the middle day itself has nothing to animate.
+        if (!still && to !== state.position) {
+          jump.current.started ??= time;
+          const now = jumpAt(jump.current, time);
+          state.position = now.position;
+          state.fade = now.fade;
+          setIndex(Math.round(now.position));
+          if (now.quoteChanged) setQuoteIndex(to);
+          draw();
+
+          if (!now.done) {
+            frame = requestAnimationFrame(tick);
+            return;
+          }
+        }
+
+        jump.current = null;
+        if (opens) {
+          latest.current.onChoose(latest.current.days[to]);
+          return;
+        }
+      }
+
+      const target = clamp(scroller.current!.scrollTop / DAY_HEIGHT, 0, last);
+      const before = state.position;
       state.position =
         still || Math.abs(target - before) < 0.002
           ? target
@@ -159,30 +214,19 @@ export function DatePicker({ days, date, onChoose, onClose }: DatePickerProps) {
         still ? 1 : fade < state.fade ? fade : state.fade + (fade - state.fade) * 0.14;
 
       setIndex(nearest);
+      setQuoteIndex(nearest);
       draw();
-
-      if (
-        choosing.current !== null &&
-        Math.abs(state.position - choosing.current) < 0.02
-      ) {
-        latest.current.onChoose(latest.current.days[choosing.current]);
-        return;
-      }
-
       frame = requestAnimationFrame(tick);
     }
 
     return () => cancelAnimationFrame(frame);
   }, [draw]);
 
-  function scrollToDay(day: number) {
-    const target = clamp(day, 0, days.length - 1);
-    scroller.current!.scrollTop = target * DAY_HEIGHT;
-    return target;
-  }
-
-  function choose(day: number) {
-    choosing.current = scrollToDay(day);
+  function jumpTo(day: number, opens: boolean) {
+    const to = clamp(day, 0, days.length - 1);
+    const { position, fade } = drawn.current;
+    jump.current = { from: position, to, fade, opens };
+    scroller.current!.scrollTop = to * DAY_HEIGHT;
   }
 
   function middleDay() {
@@ -192,7 +236,7 @@ export function DatePicker({ days, date, onChoose, onClose }: DatePickerProps) {
   function handleClick(event: MouseEvent) {
     // The quote opens its own day. In the column, the nearest date wins.
     if (event.clientX < column.current!.getBoundingClientRect().left) {
-      choose(middleDay());
+      jumpTo(middleDay(), true);
       return;
     }
 
@@ -202,11 +246,11 @@ export function DatePicker({ days, date, onChoose, onClose }: DatePickerProps) {
         place(i - drawn.current.position, height, 1).y - (event.clientY - top)
       )
     );
-    choose(distances.indexOf(Math.min(...distances)));
+    jumpTo(distances.indexOf(Math.min(...distances)), true);
   }
 
-  function stopChoosing() {
-    choosing.current = null;
+  function stopJump() {
+    jump.current = null;
   }
 
   function handleKeyDown(event: KeyboardEvent) {
@@ -219,15 +263,23 @@ export function DatePicker({ days, date, onChoose, onClose }: DatePickerProps) {
 
     if (event.key in KEY_STEPS) {
       event.preventDefault();
-      stopChoosing();
-      scrollToDay(middleDay() + KEY_STEPS[event.key]);
+      const step = KEY_STEPS[event.key];
+
+      // One day, or a key held down, scrolls like the wheel does.
+      if (Math.abs(step) === 1 || event.repeat) {
+        stopJump();
+        const day = clamp(middleDay() + step, 0, days.length - 1);
+        scroller.current!.scrollTop = day * DAY_HEIGHT;
+      } else {
+        jumpTo(middleDay() + step, false);
+      }
     } else if (event.key === "Enter" || event.key === " ") {
       event.preventDefault();
-      choose(middleDay());
+      jumpTo(middleDay(), true);
     }
   }
 
-  const { date: shownDate, quote } = days[index];
+  const { quote } = days[quoteIndex];
   const first = Math.max(0, index - REACH);
 
   return (
@@ -284,12 +336,12 @@ export function DatePicker({ days, date, onChoose, onClose }: DatePickerProps) {
         aria-orientation="vertical"
         aria-valuemax={days.length - 1}
         aria-valuemin={0}
-        aria-valuenow={index}
-        aria-valuetext={`${formatDate(shownDate)}. ${quote.text}`}
+        aria-valuenow={quoteIndex}
+        aria-valuetext={`${formatDate(days[quoteIndex].date)}. ${quote.text}`}
         className="date-picker-scroller absolute inset-0 cursor-pointer outline-none"
         onClick={handleClick}
-        onTouchStart={stopChoosing}
-        onWheel={stopChoosing}
+        onTouchStart={stopJump}
+        onWheel={stopJump}
         ref={scroller}
         role="slider"
         tabIndex={0}

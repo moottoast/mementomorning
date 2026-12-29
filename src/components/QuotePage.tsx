@@ -5,8 +5,8 @@ import { QuoteText } from "./QuoteText";
 
 interface QuotePageProps extends DailyQuote {
   dateRef?: Ref<HTMLButtonElement>;
-  /** Hides the page from the keyboard and screen readers. */
-  inert?: boolean;
+  /** Hides the page, also from the keyboard and screen readers. */
+  hidden?: boolean;
   /** Runs when a click on the date looks likely, to load the dates early. */
   onDateHover?: () => void;
   onDateClick?: () => void;
@@ -18,16 +18,15 @@ export function QuotePage({
   date,
   quote,
   dateRef,
-  inert,
+  hidden = false,
   onDateHover,
   onDateClick,
   onToday,
 }: QuotePageProps) {
   return (
     <div
-      className="page-margins flex min-h-svh flex-col justify-between gap-12 pb-4 pt-7 sm:pb-7 sm:pt-14"
+      className={`page-margins flex min-h-svh flex-col justify-between gap-12 pb-4 pt-7 sm:pb-7 sm:pt-14 ${hidden ? "invisible" : ""}`}
       data-view="page"
-      inert={inert}
     >
       <header className="flex max-w-[700px] items-center justify-between text-[1.125rem] sm:text-[1.25rem]">
         <p className="italic" data-morph="virtue">{formatVirtue(quote.virtue)}</p>
