@@ -1,0 +1,188 @@
+{
+  "01": {
+    "text": "Let us remember that justice must be kept even toward the humblest.",
+    "source": "Cicero, On Duties 1.41",
+    "question": "Who has little power over you, and how do you treat them?",
+    "virtue": "justice"
+  },
+  "02": {
+    "text": "True happiness rests on virtue.",
+    "source": "Seneca, On the Happy Life 16.1",
+    "question": "What good act has left you happier than any purchase?",
+    "virtue": "wisdom"
+  },
+  "03": {
+    "text": "Exile does not keep anyone from having courage or justice.",
+    "source": "Musonius Rufus, Lectures 9",
+    "question": "What has been taken from you that did not take your character?",
+    "virtue": "courage"
+  },
+  "04": {
+    "text": "Does an emerald become worse if no one praises it?",
+    "source": "Marcus Aurelius, Meditations 4.20",
+    "question": "What do you do well that no one has noticed?",
+    "virtue": "temperance"
+  },
+  "05": {
+    "text": "Time moves with endless speed, and we see it best when we look back.",
+    "source": "Seneca, Letters 49.2",
+    "question": "What does this month look like from behind?",
+    "virtue": "wisdom"
+  },
+  "06": {
+    "text": "What does it mean to be a citizen? To treat nothing as a private advantage, and to plan nothing as if you stood alone.",
+    "source": "Epictetus, Discourses 2.10",
+    "question": "Who else is affected by the plan you are making?",
+    "virtue": "justice"
+  },
+  "07": {
+    "text": "Set aside a few days to be content with the least and cheapest food and with rough, plain clothes. Then say to yourself: is this what I was afraid of?",
+    "source": "Seneca, Letters 18.5",
+    "question": "What could you go without for one day, just to see?",
+    "virtue": "temperance"
+  },
+  "08": {
+    "text": "Whatever anyone does or says, I must be good, as if an emerald were always saying: whatever anyone does or says, I must be an emerald and keep my color.",
+    "source": "Marcus Aurelius, Meditations 7.15",
+    "question": "Who tempts you to lose your color?",
+    "virtue": "courage"
+  },
+  "09": {
+    "text": "First of all we must take our own measure, because we usually think we can do more than we can.",
+    "source": "Seneca, On Tranquility of Mind 6.2",
+    "question": "What have you taken on that is too much for one person?",
+    "virtue": "wisdom"
+  },
+  "10": {
+    "text": "\"What place will I have in the city?\" Whatever place you can hold while staying loyal and honorable.",
+    "source": "Epictetus, Enchiridion 24",
+    "question": "What could you do for your town without giving up any of yourself?",
+    "virtue": "justice"
+  },
+  "11": {
+    "text": "Practice even the things you despair of doing. The left hand, clumsy at other work for lack of practice, holds the reins better than the right, because it has practiced that.",
+    "source": "Marcus Aurelius, Meditations 12.6",
+    "question": "What have you given up on that only needed more practice?",
+    "virtue": "courage"
+  },
+  "12": {
+    "text": "It is easier to shut out what is harmful than to govern it, and easier not to let it in than to control it once it is in.",
+    "source": "Seneca, On Anger 1.7",
+    "question": "What is easier to keep out than to manage?",
+    "virtue": "temperance"
+  },
+  "13": {
+    "text": "The philosopher's school is a doctor's office. You should not leave it feeling pleasure, but pain.",
+    "source": "Epictetus, Discourses 3.23",
+    "question": "Which honest remark still stings because it is true?",
+    "virtue": "wisdom"
+  },
+  "14": {
+    "text": "When you want to lift your spirits, think of the good qualities of the people around you.",
+    "source": "Marcus Aurelius, Meditations 6.48",
+    "question": "What do you admire in the person nearest to you?",
+    "virtue": "justice"
+  },
+  "15": {
+    "text": "Whoever has learned how to die has unlearned how to be a slave.",
+    "source": "Seneca, Letters 26.10",
+    "question": "What would lose its hold on you if you made peace with dying?",
+    "virtue": "courage"
+  },
+  "16": {
+    "text": "When you let your attention go for a little while, do not imagine that you will get it back whenever you wish.",
+    "source": "Epictetus, Discourses 4.12",
+    "question": "Where does your attention slip away most easily?",
+    "virtue": "temperance"
+  },
+  "17": {
+    "text": "No one loses any life but the one they are living, or lives any life but the one they are losing.",
+    "source": "Marcus Aurelius, Meditations 2.14",
+    "question": "What part of this day do you want to be there for?",
+    "virtue": "wisdom"
+  },
+  "18": {
+    "text": "Wherever we go, the two finest things will go with us: the nature we all share and the virtue that is our own.",
+    "source": "Seneca, Consolation to Helvia 8.2",
+    "question": "What goes with you no matter where you are sent?",
+    "virtue": "courage"
+  },
+  "19": {
+    "text": "Remember that it is not only the desire for office and wealth that makes us low and subject to others, but also the desire for quiet, for leisure, for travel, for learning.",
+    "source": "Epictetus, Discourses 4.4",
+    "question": "Which harmless wish has been bossing you around?",
+    "virtue": "temperance"
+  },
+  "20": {
+    "text": "What matters is not what is done or given, but the spirit in which it is done.",
+    "source": "Seneca, On Benefits 1.6",
+    "question": "What spirit will you bring to a small favor today?",
+    "virtue": "justice"
+  },
+  "21": {
+    "text": "Be calm toward what comes from outside, and just in whatever you yourself set in motion.",
+    "source": "Marcus Aurelius, Meditations 9.31",
+    "question": "What do you have to accept today, and what do you have to start?",
+    "virtue": "courage"
+  },
+  "22": {
+    "text": "A time will come when the light of day, and the care of a longer age, will bring out what is now hidden.",
+    "source": "Seneca, Natural Questions 7.25.4",
+    "question": "What might people understand someday that we do not?",
+    "virtue": "wisdom"
+  },
+  "23": {
+    "text": "This does not follow: \"I am richer than you, so I am better than you.\" Nor does this: \"I speak better than you, so I am better than you.\"",
+    "source": "Epictetus, Enchiridion 44",
+    "question": "What have you mistaken for being better?",
+    "virtue": "justice"
+  },
+  "24": {
+    "text": "Take care that you are not turned into a Caesar, that you are not dyed in the purple. It happens.",
+    "source": "Marcus Aurelius, Meditations 6.30",
+    "question": "How has a little power changed you?",
+    "virtue": "temperance"
+  },
+  "25": {
+    "text": "What is wisdom? Always to want the same things, and always to refuse the same things.",
+    "source": "Seneca, Letters 20.5",
+    "question": "What have you wanted steadily for years?",
+    "virtue": "wisdom"
+  },
+  "26": {
+    "text": "Nothing is easier to guide than a human soul. You only have to want it, and it is done.",
+    "source": "Epictetus, Discourses 4.9",
+    "question": "What could you set right today just by deciding to?",
+    "virtue": "courage"
+  },
+  "27": {
+    "text": "Never value anything as useful to you if it will one day force you to break your word or lose your self-respect.",
+    "source": "Marcus Aurelius, Meditations 3.7",
+    "question": "Which advantage would cost you too much?",
+    "virtue": "justice"
+  },
+  "28": {
+    "text": "It does you no good to see everything and hear everything.",
+    "source": "Seneca, On Anger 3.11",
+    "question": "What could you leave unread today?",
+    "virtue": "temperance"
+  },
+  "29": {
+    "text": "When you walk, you take care not to step on a nail or twist your ankle. Take the same care not to harm your own mind.",
+    "source": "Epictetus, Enchiridion 38",
+    "question": "What have you been letting your mind step on?",
+    "virtue": "wisdom"
+  },
+  "30": {
+    "text": "Do not hope for Plato's republic. Be content if the smallest thing moves forward.",
+    "source": "Marcus Aurelius, Meditations 9.29",
+    "question": "What is the smallest step that would still count?",
+    "virtue": "courage"
+  },
+  "31": {
+    "text": "After you have made a friend, trust. Before you make a friend, judge.",
+    "source": "Seneca, Letters 3.2",
+    "question": "Which friend deserves more of your trust?",
+    "virtue": "justice"
+  }
+}

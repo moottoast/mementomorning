@@ -7,11 +7,10 @@ const entries = Object.entries(calendar).flatMap(([month, days]) =>
   Object.entries(days).map(([day, quote]) => ({ id: `${month}-${day}`, ...quote }))
 );
 
-// December starts on the 29th until the rest of the month is written.
-const fullMonths = Object.keys(calendar).filter((month) => month !== "12");
+const months = Array.from({ length: 12 }, (_, i) => String(i + 1).padStart(2, "0"));
 
 describe("quote files", () => {
-  it.each(fullMonths)("month %s has a quote for every day", (month) => {
+  it.each(months)("month %s has a quote for every day", (month) => {
     // 2028 is a leap year, so February needs 29.
     const days = new Date(Date.UTC(2028, Number(month), 0)).getUTCDate();
     expect(Object.keys(calendar[month]).sort()).toEqual(
@@ -37,7 +36,7 @@ describe("quoteFor", () => {
     expect(quoteFor("2027-01-02").source).toBe("Seneca, Letters 2.2");
   });
 
-  it("falls back when a month has no quotes yet", () => {
+  it("falls back when a date has no quote", () => {
     expect(quoteFor("2027-13-01")).toBe(FALLBACK_QUOTE);
   });
 });
