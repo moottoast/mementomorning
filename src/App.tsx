@@ -1,6 +1,7 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useDailyQuote } from "./hooks/useDailyQuote";
 import type { DailyQuote } from "./quotes/quote";
+import { DatePicker } from "./components/DatePicker";
 import { QuotePage } from "./components/QuotePage";
 import { PageShell } from "./components/PageShell";
 import {
@@ -27,8 +28,16 @@ function useCurrentPath() {
   return path;
 }
 
+function loadDays() {
+  return import("./quotes/days");
+}
+
 function HomePage({ initial }: { initial: DailyQuote | null }) {
   const daily = useDailyQuote(initial);
+  // A day picked from the list, kept until a new day starts.
+  const [picked, setPicked] = useState<{ on: string; day: DailyQuote }>();
+  const [days, setDays] = useState<DailyQuote[]>();
+  const dateButton = useRef<HTMLButtonElement>(null);
 
   if (!daily) {
     return (
@@ -38,7 +47,50 @@ function HomePage({ initial }: { initial: DailyQuote | null }) {
     );
   }
 
-  return <QuotePage {...daily} />;
+  const today = daily.date;
+  const shown = picked?.on === today ? picked.day : daily;
+
+  async function openDates() {
+    try {
+      const { daysAround } = await loadDays();
+      setDays(daysAround(today));
+    } catch {
+      // Offline, or the site was just updated. The page stays as it is.
+    }
+  }
+
+  function closeDates() {
+    setDays(undefined);
+    // Wait until the page can take the focus again.
+    requestAnimationFrame(() =>
+      dateButton.current?.focus({ preventScroll: true })
+    );
+  }
+
+  return (
+    <>
+      <QuotePage
+        {...shown}
+        dateRef={dateButton}
+        inert={days !== undefined}
+        onDateClick={() => void openDates()}
+        onDateHover={() => void loadDays().catch(() => {})}
+        onToday={shown.date === today ? undefined : () => setPicked(undefined)}
+      />
+      {days && days.length > 0 && (
+        <DatePicker
+          date={shown.date}
+          days={days}
+          onChoose={(day) => {
+            setPicked({ on: today, day });
+            document.documentElement.scrollTop = 0;
+            closeDates();
+          }}
+          onClose={closeDates}
+        />
+      )}
+    </>
+  );
 }
 
 function NotFoundPage() {

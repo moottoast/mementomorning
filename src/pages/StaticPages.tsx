@@ -43,8 +43,8 @@ export function AboutPage() {
         <p>
           Memento Morning is a small open source web app for beginning the day
           with one Stoic quote and one reflection prompt. It is intentionally
-          quiet: no account, no feed, no archive to scroll, and no streak to
-          manage.
+          quiet: no account, no feed, and no streak to manage. To read another
+          day, click the date and scroll.
         </p>
       </Section>
 
@@ -191,6 +191,13 @@ export function FaqPage() {
         <p>
           Every day, at midnight in the visitor&apos;s own time zone. Each
           calendar date has its own quote, so a quote comes back a year later.
+        </p>
+      </Section>
+
+      <Section title="Can I read the quote for another day?">
+        <p>
+          Yes. Click the date on the home page, scroll up for earlier days or
+          down for later ones, and click a day to open it.
         </p>
       </Section>
 

@@ -30,3 +30,16 @@ export function localDate(now = new Date(), timeZone?: string) {
     day: "2-digit",
   }).format(now);
 }
+
+/** "January 2" for 2027-01-02. */
+export function formatDate(date: string, month: "long" | "short" = "long") {
+  return new Intl.DateTimeFormat("en-US", {
+    month,
+    day: "numeric",
+    timeZone: "UTC",
+  }).format(new Date(`${date}T00:00:00Z`));
+}
+
+export function formatVirtue(virtue: Virtue) {
+  return virtue.charAt(0).toUpperCase() + virtue.slice(1);
+}
