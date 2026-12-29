@@ -13,9 +13,9 @@ The browser never talks to the database. The API is read only, and there are no 
 
 ## First deploy
 
-1. Sign in: `npx wrangler login`
+1. Sign in: `npx wrangler login`. If you use Wrangler with more than one Cloudflare account, create a [profile](https://developers.cloudflare.com/workers/wrangler/profiles/) for this one and add `--profile <name>` to every command below that uses `npx wrangler`.
 2. Create the database: `npx wrangler d1 create mementomorning`
-3. Copy the `database_id` it prints into the `d1_databases` entry in `wrangler.jsonc`, and commit it. It is an identifier, not a secret.
+3. Put the `database_id` it prints in the `d1_databases` entry in `wrangler.jsonc`, and commit it. It is an identifier, not a secret.
 4. Create the table: `npm run db:migrate -- --remote`
 5. Deploy: `npm run deploy`
 
@@ -51,7 +51,7 @@ Connect the repository under the Worker's **Settings > Builds**:
 - **Build command:** `npm run build`
 - **Deploy command:** `npx wrangler deploy`
 
-Commit the `database_id` first, so builds always use the same database. Migrations are not part of the build. Run `npm run db:migrate -- --remote` yourself before you merge a change that needs one.
+Migrations are not part of the build. Run `npm run db:migrate -- --remote` yourself before you merge a change that needs one.
 
 ## Troubleshooting
 

@@ -15,8 +15,8 @@
     {
       "binding": "DB",
       "database_name": "mementomorning",
-      // Add "database_id" here after `npx wrangler d1 create mementomorning`.
-      // It is an identifier, not a secret. See docs/deploying-to-cloudflare.md.
+      // An identifier, not a secret. A fork needs its own: see docs/deploying-to-cloudflare.md.
+      "database_id": "374c9b8b-6ca5-4270-a274-a2ab2f2c8a5a",
       "migrations_dir": "migrations"
     }
   ],
