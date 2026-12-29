@@ -43,6 +43,14 @@ Preferred source editions:
 
 When using a copyrighted modern translation, work from an authorized copy or a legitimate preview available to the content producer. Keep each quote short enough for a daily quote app and cite the ancient work and passage in `attribution`; keep translator/source notes in the drafting review if needed.
 
+### Original Translations
+
+A new translation made for Memento Morning is also an approved source. It must be made from the Greek or Latin, not by rewording someone else's English version.
+
+- Check the original wording and the passage number before adding a quote.
+- Keep the meaning. Trim a passage only where the remaining sentence still says what the author said.
+- When a saying survives only in a later author, name both: `Zeno of Citium, in Diogenes Laertius, Lives 7.23`.
+
 ### Quote Voice and Recitation
 
 Prefer passages that can be read aloud naturally on the first try. A quote should land like a bell, not like homework.
@@ -143,7 +151,7 @@ Before finalizing a CSV batch:
 - [ ] Every `date` is unique and in `YYYY-MM-DD` format
 - [ ] Every `virtue` is exactly one of: `wisdom`, `courage`, `justice`, `temperance`
 - [ ] Attributions include the specific work and passage when known
-- [ ] Quote text comes from a preferred modern translation or another explicitly approved readable source
+- [ ] Quote text comes from a preferred modern translation, an original translation, or another explicitly approved readable source
 - [ ] Quotes pass the read-aloud test: clear, complete, recitable, and free of archaic diction
 - [ ] Reflections are questions (end with `?`), not statements
 - [ ] No duplicate quotes across batches

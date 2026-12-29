@@ -1,19 +1,31 @@
-// Usage: npm run quotes:import -- [--remote] file.csv [more.csv ...]
+// Usage: npm run quotes:import -- [--remote] [--profile name] file.csv [more.csv ...]
 // Writes to the local database unless --remote is given.
 import { execFileSync } from "node:child_process";
 import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import path from "node:path";
+import { parseArgs } from "node:util";
 import { readQuotes, toUpsertSql } from "./quotes-csv.mjs";
 
-const args = process.argv.slice(2);
-const target = args.includes("--remote") ? "--remote" : "--local";
-const files = args.filter((arg) => arg !== "--remote");
+const usage =
+  "Usage: npm run quotes:import -- [--remote] [--profile name] file.csv [more.csv ...]";
 
-if (!files.length || files.some((file) => file.startsWith("-"))) {
-  console.error(
-    "Usage: npm run quotes:import -- [--remote] file.csv [more.csv ...]"
-  );
+let options;
+try {
+  options = parseArgs({
+    allowPositionals: true,
+    options: { remote: { type: "boolean" }, profile: { type: "string" } },
+  });
+} catch {
+  options = { values: {}, positionals: [] };
+}
+
+const { values, positionals: files } = options;
+const target = values.remote ? "--remote" : "--local";
+const profile = values.profile ? ["--profile", values.profile] : [];
+
+if (!files.length) {
+  console.error(usage);
   process.exit(1);
 }
 
@@ -39,7 +51,7 @@ try {
   writeFileSync(sqlFile, toUpsertSql(quotes));
   execFileSync(
     "npx",
-    ["wrangler", "d1", "execute", "DB", target, "--yes", "--file", sqlFile],
+    ["wrangler", "d1", "execute", "DB", target, ...profile, "--yes", "--file", sqlFile],
     { stdio: "inherit" }
   );
   console.log(`Imported ${quotes.length} quotes (${target.slice(2)}).`);

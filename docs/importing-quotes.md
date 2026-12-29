@@ -30,6 +30,8 @@ Then load the live one:
 npm run quotes:import -- --remote content/2027-01-01_to_2027-01-31.csv
 ```
 
+Add `--profile <name>` if you use a Wrangler profile for this Cloudflare account.
+
 You can pass several files at once. Every row in every file is checked before anything is written, and a bad row stops the import with its file and row number.
 
 If a date already has a quote, the import replaces it. There is no need to delete rows first.
