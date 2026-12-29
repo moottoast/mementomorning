@@ -73,6 +73,19 @@ describe("choosing another day", () => {
     expect([...seen]).not.toContain("Text 0");
   });
 
+  it("keeps the footer link working after a change of day", async () => {
+    const slider = await openPicker();
+    fireEvent.keyDown(slider, { key: "ArrowUp" });
+    fireEvent.keyDown(slider, { key: "Enter" });
+    await waitFor(() => expect(screen.queryByRole("dialog")).toBeNull());
+
+    fireEvent.click(screen.getByRole("link", { name: "Memento Morning" }));
+    expect(
+      screen.getByRole("heading", { name: "About Memento Morning" })
+    ).toBeInTheDocument();
+    window.history.replaceState({}, "", "/");
+  });
+
   it("closes with Escape and keeps the day", async () => {
     const slider = await openPicker();
     fireEvent.keyDown(slider, { key: "ArrowDown" });

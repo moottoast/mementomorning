@@ -80,7 +80,7 @@ function HomePage({ initial }: { initial: DailyQuote | null }) {
       <QuotePage
         {...shown}
         dateRef={dateButton}
-        inert={days !== undefined}
+        hidden={days !== undefined}
         onDateClick={() => void openDates()}
         onDateHover={() => void loadDays().catch(() => {})}
         onToday={shown.date === today ? undefined : () => morph(() => setPicked(undefined))}
