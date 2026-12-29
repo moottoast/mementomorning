@@ -38,9 +38,12 @@ The order matters, because Vercel keeps serving the live site until the last ste
    Set the A and CNAME records to **DNS only** for now, so the site keeps running on Vercel through the nameserver change.
 4. **Change the nameservers in AWS.** In the Route 53 console, go to **Registered domains > mementomorning.com > Actions > Edit name servers**. Replace the four `awsdns` servers with the two that Cloudflare assigned, then choose **Update**. DNSSEC is not on for this domain, so there is nothing to turn off first. The registration stays at AWS.
 5. **Wait for the domain to show Active** in Cloudflare. Resolvers can hold the old nameservers for up to two days, so leave the Route 53 hosted zone alone until then. Both sets of nameservers point to Vercel in the meantime.
-6. **Switch the site to the Worker.** Delete the A record for `mementomorning.com`, then open the Worker's **Settings > Domains & Routes** and add `mementomorning.com` as a custom domain. Do these back to back.
+6. **Switch the site to the Worker.** First check that **SSL/TLS > Edge Certificates** shows an active certificate. Delete the A record for `mementomorning.com`, then open the Worker's **Domains** tab and add `mementomorning.com` as a custom domain. Do these back to back.
 7. **Point `www` at the main domain.** Change the `www` record to a proxied CNAME to `mementomorning.com`, and add a redirect rule from `www` to the root domain.
-8. **Check the live site**, then leave Vercel and Supabase in place for a week before deleting them.
+8. **Check two zone settings.**
+   - Under **SSL/TLS > Edge Certificates**, turn on **Always Use HTTPS**. It is off by default.
+   - Under **Web Analytics > Manage site**, choose **Disable**. Cloudflare can add its analytics script to every page of a proxied domain, and the privacy page says the site has none.
+9. **Check the live site**, then leave Vercel and Supabase in place for a week before deleting them.
 
 **To roll back** after step 6, remove the custom domain from the Worker and put the Vercel A record back as **DNS only**.
 
