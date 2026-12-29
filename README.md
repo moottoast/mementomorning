@@ -38,10 +38,9 @@ A Cloudflare account is only needed to deploy.
 ```bash
 npm install
 npm run db:migrate
-npm run quotes:import -- content/*.csv
 ```
 
-This creates a local D1 database from [`migrations/`](migrations/) and loads the quotes in [`content/`](content/).
+This creates a local D1 database from [`migrations/`](migrations/), with no quotes in it. The site shows a fallback quote until you [import some](docs/importing-quotes.md).
 
 ### Content Development
 

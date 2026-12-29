@@ -17,24 +17,17 @@ The browser never talks to the database. The API is read only, and there are no 
 2. Create the database: `npx wrangler d1 create mementomorning`
 3. Copy the `database_id` it prints into the `d1_databases` entry in `wrangler.jsonc`, and commit it. It is an identifier, not a secret.
 4. Create the table: `npm run db:migrate -- --remote`
-5. Load the quotes: `npm run quotes:import -- --remote quotes.csv` (see [Importing Quotes](importing-quotes.md))
-6. Deploy: `npm run deploy`
+5. Deploy: `npm run deploy`
 
-Wrangler prints a `workers.dev` address. Check it before touching DNS.
+Wrangler prints a `workers.dev` address. Check it before touching DNS. Quotes can be loaded any time after this (see [Importing Quotes](importing-quotes.md)).
 
 ## Moving from Vercel and Supabase
 
 The order matters, because Vercel keeps serving the live site until the last step.
 
 1. **Stop Vercel's automatic deploys** before this change is merged to `main`. In the Vercel project, go to **Settings > Git** and disconnect the repository. The current deployment stays up. If Vercel builds the new code, the quote request has nothing to answer it and visitors get the fallback quote.
-2. **Export the quotes from Supabase.** In **Table Editor > quotes**, export the table as CSV. This file is the source of truth, because the live table can hold rows that `content/` does not.
-3. **Do the first deploy** above, importing that export. Compare the row counts:
-
-   ```bash
-   npx wrangler d1 execute DB --remote --command "SELECT COUNT(*), MIN(date), MAX(date) FROM quotes"
-   ```
-
-4. **Add the domain to Cloudflare.** Under **Domains**, choose **Onboard a domain** and enter `mementomorning.com`. Compare the imported records with the Route 53 hosted zone, because the scan can miss some. As of 2026-12-29 public DNS shows:
+2. **Do the first deploy** above. The new database starts empty: the old Supabase quotes are not carried over. The site shows the fallback quote until new ones are imported.
+3. **Add the domain to Cloudflare.** Under **Domains**, choose **Onboard a domain** and enter `mementomorning.com`. Compare the imported records with the Route 53 hosted zone, because the scan can miss some. As of 2026-12-29 public DNS shows:
 
    | Name | Type | Value |
    |------|------|-------|
@@ -43,13 +36,13 @@ The order matters, because Vercel keeps serving the live site until the last ste
    | `mementomorning.com` | TXT | `google-site-verification=…` (keep this one) |
 
    Set the A and CNAME records to **DNS only** for now, so the site keeps running on Vercel through the nameserver change.
-5. **Change the nameservers in AWS.** In the Route 53 console, go to **Registered domains > mementomorning.com > Actions > Edit name servers**. Replace the four `awsdns` servers with the two that Cloudflare assigned, then choose **Update**. DNSSEC is not on for this domain, so there is nothing to turn off first. The registration stays at AWS.
-6. **Wait for the domain to show Active** in Cloudflare. Resolvers can hold the old nameservers for up to two days, so leave the Route 53 hosted zone alone until then. Both sets of nameservers point to Vercel in the meantime.
-7. **Switch the site to the Worker.** Delete the A record for `mementomorning.com`, then open the Worker's **Settings > Domains & Routes** and add `mementomorning.com` as a custom domain. Do these back to back.
-8. **Point `www` at the main domain.** Change the `www` record to a proxied CNAME to `mementomorning.com`, and add a redirect rule from `www` to the root domain.
-9. **Check the live site**, then leave Vercel and Supabase in place for a week before deleting them.
+4. **Change the nameservers in AWS.** In the Route 53 console, go to **Registered domains > mementomorning.com > Actions > Edit name servers**. Replace the four `awsdns` servers with the two that Cloudflare assigned, then choose **Update**. DNSSEC is not on for this domain, so there is nothing to turn off first. The registration stays at AWS.
+5. **Wait for the domain to show Active** in Cloudflare. Resolvers can hold the old nameservers for up to two days, so leave the Route 53 hosted zone alone until then. Both sets of nameservers point to Vercel in the meantime.
+6. **Switch the site to the Worker.** Delete the A record for `mementomorning.com`, then open the Worker's **Settings > Domains & Routes** and add `mementomorning.com` as a custom domain. Do these back to back.
+7. **Point `www` at the main domain.** Change the `www` record to a proxied CNAME to `mementomorning.com`, and add a redirect rule from `www` to the root domain.
+8. **Check the live site**, then leave Vercel and Supabase in place for a week before deleting them.
 
-**To roll back** after step 7, remove the custom domain from the Worker and put the Vercel A record back as **DNS only**.
+**To roll back** after step 6, remove the custom domain from the Worker and put the Vercel A record back as **DNS only**.
 
 ## Deploying on every push
 

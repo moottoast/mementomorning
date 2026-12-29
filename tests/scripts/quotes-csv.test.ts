@@ -1,19 +1,19 @@
 // @vitest-environment node
-import { readdirSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { readQuotes } from "../../scripts/quotes-csv.mjs";
 
 const HEADER = "date,quote_text,attribution,reflection,virtue\n";
 
 describe("readQuotes", () => {
-  it("reads every CSV in content/", () => {
-    const quotes = readdirSync("content")
-      .filter((file) => file.endsWith(".csv"))
-      .flatMap((file) => readQuotes(readFileSync(`content/${file}`, "utf8"), file));
-    expect(quotes).toHaveLength(114);
+  it("reads plain and quoted fields", () => {
+    const quotes = readQuotes(
+      `${HEADER}2026-02-03,"One, two","A, B",r?,wisdom\n2026-02-04,q,a,r?,justice\n`
+    );
+    expect(quotes).toHaveLength(2);
+    expect(quotes[0]).toMatchObject({ quote_text: "One, two", attribution: "A, B" });
   });
 
-  it("reads a Supabase export, with extra columns and quoted line breaks", () => {
+  it("ignores extra columns and keeps quoted line breaks", () => {
     const [quote] = readQuotes(
       'id,date,quote_text,attribution,reflection,virtue,created_at\r\nabc,2026-01-02,"Say ""yes"",\nthen go",A,B?,wisdom,2026-05-10 01:02:03+00\r\n'
     );

@@ -1,4 +1,4 @@
-// Turns quote CSVs (ours, or a Supabase table export) into upsert SQL for D1.
+// Turns quote CSVs into upsert SQL for D1.
 
 const REQUIRED = ["date", "quote_text", "attribution", "reflection", "virtue"];
 const VIRTUES = ["wisdom", "courage", "justice", "temperance"];
