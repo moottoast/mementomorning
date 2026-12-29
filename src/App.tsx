@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { useDailyQuote } from "./hooks/useDailyQuote";
+import { morph } from "./morph";
 import type { DailyQuote } from "./quotes/quote";
 import { DatePicker } from "./components/DatePicker";
 import { QuotePage } from "./components/QuotePage";
@@ -53,14 +54,21 @@ function HomePage({ initial }: { initial: DailyQuote | null }) {
   async function openDates() {
     try {
       const { daysAround } = await loadDays();
-      setDays(daysAround(today));
+      const next = daysAround(today);
+      if (next.length > 0) morph(() => setDays(next));
     } catch {
       // Offline, or the site was just updated. The page stays as it is.
     }
   }
 
-  function closeDates() {
-    setDays(undefined);
+  function closeDates(day?: DailyQuote) {
+    morph(() => {
+      if (day) {
+        setPicked({ on: today, day });
+        document.documentElement.scrollTop = 0;
+      }
+      setDays(undefined);
+    });
     // Wait until the page can take the focus again.
     requestAnimationFrame(() =>
       dateButton.current?.focus({ preventScroll: true })
@@ -75,18 +83,14 @@ function HomePage({ initial }: { initial: DailyQuote | null }) {
         inert={days !== undefined}
         onDateClick={() => void openDates()}
         onDateHover={() => void loadDays().catch(() => {})}
-        onToday={shown.date === today ? undefined : () => setPicked(undefined)}
+        onToday={shown.date === today ? undefined : () => morph(() => setPicked(undefined))}
       />
-      {days && days.length > 0 && (
+      {days && (
         <DatePicker
           date={shown.date}
           days={days}
-          onChoose={(day) => {
-            setPicked({ on: today, day });
-            document.documentElement.scrollTop = 0;
-            closeDates();
-          }}
-          onClose={closeDates}
+          onChoose={closeDates}
+          onClose={() => closeDates()}
         />
       )}
     </>

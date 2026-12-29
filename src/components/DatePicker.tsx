@@ -8,6 +8,7 @@ import {
   type MouseEvent,
 } from "react";
 import { formatDate, formatVirtue, type DailyQuote } from "../quotes/quote";
+import { QuoteText } from "./QuoteText";
 
 /** How far to scroll for one day, in pixels. */
 const DAY_HEIGHT = 40;
@@ -15,6 +16,10 @@ const DAY_HEIGHT = 40;
 const REACH = 14;
 /** The angle between two days on the drum, in radians. */
 const DAY_ANGLE = 0.135;
+
+/** Space between the quote and the dates, and above and below the quote. */
+const QUOTE_GAP = 16;
+const HEADER_HEIGHT = 88;
 
 const KEY_STEPS: Record<string, number> = {
   ArrowUp: -1,
@@ -92,15 +97,18 @@ export function DatePicker({ days, date, onChoose, onClose }: DatePickerProps) {
     latest.current = { days, onChoose };
   });
 
-  // New rows need their place before they are painted, and a long quote on a
-  // short screen has to shrink to fit.
+  // New rows need their place, and a new quote its size, before they are painted.
   useLayoutEffect(() => {
     function fit() {
-      const box = block.current;
-      if (box?.parentElement) {
-        const room = box.parentElement.clientHeight;
-        box.style.scale = String(Math.min(1, room / (box.offsetHeight || 1)));
-      }
+      const box = block.current!;
+      const width = column.current!.offsetLeft - QUOTE_GAP;
+      const height = scroller.current!.clientHeight - 2 * HEADER_HEIGHT;
+      box.style.scale = String(
+        Math.min(
+          width / (box.offsetWidth || 1),
+          height / (box.offsetHeight || 1)
+        )
+      );
       draw();
     }
 
@@ -226,38 +234,45 @@ export function DatePicker({ days, date, onChoose, onClose }: DatePickerProps) {
     <div
       aria-label="Choose a day"
       aria-modal="true"
-      className="date-picker fixed inset-0 bg-bg"
+      className="fixed inset-0 bg-bg"
+      data-view="dates"
       onKeyDown={handleKeyDown}
       role="dialog"
     >
       <div className="page-margins absolute inset-0">
         <div className="relative flex h-full max-w-[700px] items-center">
-          <div className="flex h-[calc(100%-11rem)] flex-1 items-center">
-            <div className="w-full origin-left" ref={block}>
-              <blockquote className="text-pretty text-[1.3125rem] leading-[1.24] tracking-[-0.015em] sm:text-[2rem]">
-                {quote.text}
-              </blockquote>
-              <p className="mt-4 text-[1rem] text-secondary sm:text-[1.125rem]">
-                {quote.source}
-              </p>
-              <p className="mt-6 text-balance text-[1.125rem] italic leading-[1.45] sm:mt-8 sm:text-[1.3125rem]">
-                {quote.question}
-              </p>
-            </div>
+          {/* As wide as on the page, then scaled down, so the lines break in
+              the same places and the text can grow into the page. */}
+          <div
+            className="absolute left-0 w-full origin-left"
+            data-morph="quote"
+            data-morph-key={quote.text}
+            ref={block}
+          >
+            <QuoteText quote={quote} />
           </div>
           <div
             aria-hidden="true"
-            className="date-picker-days relative ml-4 h-full w-[6.5rem] sm:ml-10 sm:w-[13rem]"
+            className="date-picker-days relative ml-auto h-full w-[4.75rem] sm:w-[11rem]"
+            data-fade
             ref={column}
           >
             {days.slice(first, index + REACH + 1).map((day, i) => (
               <div
-                className="absolute right-0 top-0 origin-right whitespace-nowrap text-[1.5rem] leading-none sm:text-[2.125rem]"
+                className="absolute right-0 top-0 origin-right whitespace-nowrap text-[1.5rem] leading-none sm:text-[1.875rem]"
                 data-index={first + i}
                 key={day.date}
               >
-                <span className="sm:hidden">{formatDate(day.date, "short")}</span>
-                <span className="max-sm:hidden">{formatDate(day.date)}</span>
+                {(["short", "long"] as const).map((month) => (
+                  <span
+                    className={month === "short" ? "sm:hidden" : "max-sm:hidden"}
+                    data-morph={first + i === index ? "date" : undefined}
+                    data-morph-key={day.date}
+                    key={month}
+                  >
+                    {formatDate(day.date, month)}
+                  </span>
+                ))}
               </div>
             ))}
           </div>
@@ -292,9 +307,10 @@ export function DatePicker({ days, date, onChoose, onClose }: DatePickerProps) {
 
       <div className="page-margins pointer-events-none absolute inset-x-0 top-0 pt-7 sm:pt-14">
         <div className="flex max-w-[700px] items-center justify-between text-[1.125rem] sm:text-[1.25rem]">
-          <p className="italic">{formatVirtue(quote.virtue)}</p>
+          <p className="italic" data-morph="virtue">{formatVirtue(quote.virtue)}</p>
           <button
             className="quiet-button pointer-events-auto"
+            data-fade
             onClick={onClose}
             type="button"
           >
