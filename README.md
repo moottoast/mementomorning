@@ -9,9 +9,9 @@ Memento Morning serves a single stoic quote each day — no feeds, no archives, 
 ## Tech Stack
 
 - **Frontend:** React, Vite, Tailwind CSS v4
-- **Data:** Supabase (Postgres)
+- **Data:** Cloudflare D1 (SQLite)
 - **Icons:** Phosphor Icons (light weight)
-- **Hosting:** Vercel
+- **Hosting:** Cloudflare Workers
 
 ## Public Pages
 
@@ -29,27 +29,19 @@ Canonical URLs, Open Graph metadata, structured data, route HTML files, `sitemap
 
 ### Prerequisites
 
-- Node.js 18+
-- A [Supabase](https://supabase.com) project
+- Node.js 22.19+
+
+A Cloudflare account is only needed to deploy.
 
 ### Setup
 
 ```bash
 npm install
-cp .env.example .env.local
+npm run db:migrate
+npm run quotes:import -- content/*.csv
 ```
 
-Edit `.env.local` with your Supabase project URL and anon key (found in Supabase Dashboard > Settings > API).
-
-### Database
-
-Run the migration in your Supabase SQL Editor:
-
-1. Go to your Supabase project > **SQL Editor**
-2. Paste the contents of [`supabase/migrations/001_create_quotes.sql`](supabase/migrations/001_create_quotes.sql)
-3. Click **Run**
-
-This creates the `quotes` table, enables Row Level Security (read-only public access), and seeds a few sample quotes.
+This creates a local D1 database from [`migrations/`](migrations/) and loads the quotes in [`content/`](content/).
 
 ### Content Development
 
@@ -57,42 +49,42 @@ The [`content/`](content/) folder is the working space for drafting and reviewin
 
 ### Importing Quotes
 
-See the [Importing Quotes Guide](docs/importing-quotes.md) for instructions on loading finalized content from CSV files into Supabase.
+See the [Importing Quotes Guide](docs/importing-quotes.md) for instructions on loading finalized content from CSV files into D1.
 
 ### Development
 
 ```bash
-npm run dev
+npm run dev:api   # quote API on port 8787
+npm run dev       # site with hot reload, in a second terminal
 ```
 
-### Deploying to Vercel
+To run the built site exactly as Cloudflare serves it, use `npm run preview`.
 
-See the [Deployment Guide](docs/deploying-to-vercel.md) for connecting Supabase and deploying to Vercel without exposing secrets.
+### Deploying
 
-If you are finishing the old-to-new name migration, use the [Rename Runbook](docs/rename-to-mementomorning.md) for the GitHub, Vercel, DNS, and Supabase dashboard steps.
+See the [Deployment Guide](docs/deploying-to-cloudflare.md) for deploying to Cloudflare, including the move from Vercel and Supabase.
 
 ### Tests
 
 ```bash
-npx vitest run
+npm test
 ```
 
 ### Technical SEO Checks
 
 ```bash
-npm run build
 npm run preview
 ```
 
 After preview starts, verify:
 
-- `http://localhost:4173/sitemap.xml`
-- `http://localhost:4173/robots.txt`
-- Direct route loads such as `http://localhost:4173/about`
+- `http://localhost:8787/sitemap.xml`
+- `http://localhost:8787/robots.txt`
+- Direct route loads such as `http://localhost:8787/about`
 
 ## How It Works
 
-The app determines the visitor's local date, then queries Supabase for the most recent quote matching that month and day. This allows year-over-year rotation — add quotes for 2027 and they'll automatically take priority over 2026 entries for the same dates.
+The app determines the visitor's local date, then asks the Worker for the most recent quote matching that month and day. This allows year-over-year rotation — add quotes for 2027 and they'll automatically take priority over 2026 entries for the same dates.
 
 If no quote exists for today, a fallback quote from Seneca is displayed.
 

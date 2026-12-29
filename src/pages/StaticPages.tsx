@@ -286,8 +286,8 @@ export function PrivacyPage() {
 
       <Section title="Services the app loads">
         <p>
-          Memento Morning loads the front-end application from its hosting
-          provider, requests the daily quote from Supabase, and loads the Inter
+          Memento Morning loads the front-end application and the daily quote
+          from Cloudflare, which hosts the site and its database, and the Inter
           font from Google Fonts. Those providers may process standard technical
           information, such as IP address, browser details, request time, and the
           requested URL, to deliver their services and maintain security.
