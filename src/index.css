@@ -1,22 +1,28 @@
 @import "tailwindcss";
 
-/* Latin only. The full set adds 100 KB for characters the site barely uses. */
+/* Newsreader, cut down to Latin at regular weight. The optical size axis stays,
+   so large type gets finer shapes than small type. */
 @font-face {
-  font-family: "Inter Variable";
+  font-family: "Newsreader";
   font-style: normal;
-  font-weight: 100 900;
+  font-weight: 400;
   font-display: swap;
-  src: url("@fontsource-variable/inter/files/inter-latin-wght-normal.woff2")
-    format("woff2");
+  src: url("./fonts/newsreader-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Newsreader";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("./fonts/newsreader-italic.woff2") format("woff2");
 }
 
 @theme {
-  --color-bg: #f8f9fb;
-  --color-primary: #1e293b;
-  --color-secondary: #5b6a7f;
-  --color-reflection: #475569;
-  --color-heart: #5b6a7f;
-  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --color-bg: #ffffff;
+  --color-primary: #141414;
+  --color-secondary: #666666;
+  --font-serif: "Newsreader", Georgia, serif;
 }
 
 :root {
@@ -25,14 +31,34 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --color-bg: #12161d;
-    --color-primary: #e5e9f0;
-    --color-secondary: #94a0b2;
-    --color-reflection: #bcc5d3;
-    --color-heart: #94a0b2;
+    --color-bg: #101010;
+    --color-primary: #ececec;
+    --color-secondary: #9a9a9a;
   }
 }
 
 body {
   background: var(--color-bg);
+  color: var(--color-primary);
+  font-family: var(--font-serif);
+}
+
+/* A wide left margin on large screens, like a book page. */
+@utility page-margins {
+  padding-inline: 1.75rem;
+
+  @media (width >= 40rem) {
+    padding-inline: clamp(3.5rem, 16.7vw, 20rem) 3.5rem;
+  }
+}
+
+@utility quiet-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  color: var(--color-secondary);
+
+  &:hover {
+    color: var(--color-primary);
+  }
 }

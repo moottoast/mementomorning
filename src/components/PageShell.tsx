@@ -1,24 +1,14 @@
 import type { ReactNode } from "react";
 import { Footer } from "./Footer";
+import { Link } from "./Link";
 
-export function PageShell({
-  children,
-  centered = false,
-}: {
-  children: ReactNode;
-  centered?: boolean;
-}) {
+export function PageShell({ children }: { children: ReactNode }) {
   return (
-    <div className="min-h-screen bg-bg font-sans text-primary flex flex-col">
-      <main
-        className={
-          centered
-            ? "flex-1 flex flex-col items-center justify-center px-6 py-10 text-center sm:px-8"
-            : "flex-1 px-6 py-10 sm:px-8"
-        }
-      >
-        {children}
-      </main>
+    <div className="page-margins flex min-h-svh flex-col pb-10 pt-4 sm:pt-11">
+      <Link className="quiet-link self-start text-[1.0625rem]" href="/">
+        Memento Morning
+      </Link>
+      <main className="flex-1 pb-20 pt-10 sm:pt-14">{children}</main>
       <Footer />
     </div>
   );

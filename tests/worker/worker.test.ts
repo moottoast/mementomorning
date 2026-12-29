@@ -30,10 +30,10 @@ describe("GET /", () => {
   it("sends the quote for the visitor's own date", async () => {
     const tokyo = await (await get("/", {}, "Asia/Tokyo")).text();
     expect(tokyo).toContain("To be everywhere is to be nowhere.");
-    expect(tokyo).toContain("Saturday, January 2");
+    expect(tokyo).toContain("January 2</time>");
 
     const newYork = await (await get("/", {}, "America/New_York")).text();
-    expect(newYork).toContain("Friday, January 1");
+    expect(newYork).toContain("January 1</time>");
     expect(newYork).toContain('"date":"2027-01-01"');
   });
 

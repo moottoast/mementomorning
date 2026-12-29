@@ -3,25 +3,25 @@ import { Link } from "./Link";
 
 export function Footer() {
   return (
-    <footer className="px-6 py-8 text-center text-xs text-secondary tracking-wide leading-relaxed sm:px-8">
+    <footer className="max-w-[640px] text-[1.0625rem] leading-relaxed text-secondary">
       <nav
         aria-label="Footer"
-        className="mb-4 flex flex-wrap justify-center gap-x-4 gap-y-2"
+        className="mb-3 flex flex-wrap gap-x-5"
       >
-        <Link className="transition hover:text-primary" href="/about">
+        <Link className="quiet-link" href="/about">
           About
         </Link>
-        <Link className="transition hover:text-primary" href="/memento-mori">
+        <Link className="quiet-link" href="/memento-mori">
           Memento Mori
         </Link>
-        <Link className="transition hover:text-primary" href="/faq">
+        <Link className="quiet-link" href="/faq">
           FAQ
         </Link>
-        <Link className="transition hover:text-primary" href="/privacy">
+        <Link className="quiet-link" href="/privacy">
           Privacy
         </Link>
         <a
-          className="transition hover:text-primary"
+          className="quiet-link"
           href={GITHUB_URL}
           rel="noreferrer"
           target="_blank"
@@ -29,9 +29,8 @@ export function Footer() {
           GitHub
         </a>
       </nav>
-      <p>Memento Morning · A quiet daily practice</p>
       <p>
-        Made with <span className="text-heart">♥</span> by 13 Guys Named Ed in
+        Made with ♥ by 13 Guys Named Ed in
         sunny Clearwater, Florida
       </p>
     </footer>

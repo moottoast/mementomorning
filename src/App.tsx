@@ -32,9 +32,9 @@ function HomePage({ initial }: { initial: DailyQuote | null }) {
 
   if (!daily) {
     return (
-      <PageShell centered>
+      <main className="min-h-svh">
         <h1 className="sr-only">Memento Morning</h1>
-      </PageShell>
+      </main>
     );
   }
 
@@ -43,12 +43,12 @@ function HomePage({ initial }: { initial: DailyQuote | null }) {
 
 function NotFoundPage() {
   return (
-    <PageShell centered>
-      <div className="max-w-[600px]">
-        <h1 className="text-3xl font-light tracking-normal text-primary">
+    <PageShell>
+      <div className="max-w-[640px]">
+        <h1 className="text-[1.875rem] leading-[1.24] tracking-[-0.015em] sm:text-[2.875rem]">
           Page not found
         </h1>
-        <p className="mt-6 leading-8 text-reflection">
+        <p className="mt-8 text-[1.1875rem] leading-[1.6]">
           This page is not part of the public Memento Morning site.
         </p>
       </div>

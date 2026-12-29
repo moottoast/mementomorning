@@ -10,7 +10,7 @@ Memento Morning serves a single stoic quote each day — no feeds, no archives, 
 
 - **Frontend:** React, Vite, Tailwind CSS v4
 - **Quotes:** JSON files in [`content/quotes/`](content/quotes)
-- **Icons:** Phosphor Icons (light weight)
+- **Type:** Newsreader, served from the site
 - **Hosting:** Cloudflare Workers
 
 ## Public Pages

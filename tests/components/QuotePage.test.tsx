@@ -30,13 +30,15 @@ describe("QuotePage", () => {
     expect(screen.getByText("Wisdom")).toBeInTheDocument();
   });
 
-  it("renders the quote date as today's entry", () => {
+  it("renders the quote date", () => {
     render(<QuotePage date="2026-05-10" quote={mockQuote} />);
-    expect(screen.getByText("Today / Sunday, May 10")).toBeInTheDocument();
+    expect(screen.getByText("May 10")).toBeInTheDocument();
   });
 
-  it("renders the footer", () => {
+  it("links to the about page", () => {
     render(<QuotePage date="2026-05-10" quote={mockQuote} />);
-    expect(screen.getByText(/13 Guys Named Ed/)).toBeInTheDocument();
+    expect(
+      screen.getByRole("link", { name: "Memento Morning" })
+    ).toHaveAttribute("href", "/about");
   });
 });

@@ -3,9 +3,12 @@ import { describe, it, expect } from "vitest";
 import { Footer } from "../../src/components/Footer";
 
 describe("Footer", () => {
-  it("renders the project name", () => {
+  it("links to the other pages", () => {
     render(<Footer />);
-    expect(screen.getByText(/Memento Morning/)).toBeInTheDocument();
+    const links = screen.getAllByRole("link").map((a) => a.getAttribute("href"));
+    expect(links).toEqual(
+      expect.arrayContaining(["/about", "/memento-mori", "/faq", "/privacy"])
+    );
   });
 
   it("renders the creator credit", () => {
