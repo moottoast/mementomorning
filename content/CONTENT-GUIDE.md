@@ -19,15 +19,14 @@ Each file has one entry per day of the month:
 - `question` ends with a question mark.
 - `virtue` is `wisdom`, `courage`, `justice` or `temperance`.
 
-Entries have no year, because each quote comes back on the same date every year. February has 29 entries. Holidays that move, such as Martin Luther King Jr. Day, need a check each year.
+Entries have no year, because each quote comes back on the same date every year. February has 29 entries. Holidays that move, such as Martin Luther King Jr. Day, Mother's Day, Memorial Day, Father's Day, Labor Day and Thanksgiving, need a check each year.
 
-## Adding a Month
+## Changing a Quote
 
-1. Add the file, such as `quotes/04-april.json`.
-2. Import it in [`src/quotes/calendar.ts`](../src/quotes/calendar.ts).
-3. Run `npm test`. It fails on a missing day, an empty field, an unknown virtue or a repeated quote.
+1. Edit the entry in that month's file.
+2. Run `npm test`. It fails on a missing day, an empty field, an unknown virtue or a repeated quote.
 
-A month with no file, or a day missing from one, shows the fallback quote.
+A day missing from a file shows the fallback quote.
 
 ## Content Goals
 
@@ -82,9 +81,10 @@ Draw from the full breadth of stoic philosophy, not just the "big three." Aim fo
 - **Cleanthes** — Hymn to Zeus, Fragments
 - **Chrysippus** — Fragments
 - **Zeno of Citium** — Fragments
-- **Hierocles** — Elements of Ethics
+- **Hierocles** — Elements of Ethics, fragments in Stobaeus
 - **Posidonius** — Fragments
 - **Cato the Younger** — as quoted by Plutarch, Lucan, etc.
+- **Cicero** — On Duties and Stoic Paradoxes, where he sets out Stoic teaching. He was not a Stoic himself.
 
 ### Virtue Classification
 

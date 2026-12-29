@@ -52,5 +52,5 @@ Connect the repository under the Worker's **Settings > Builds**:
 
 ## Troubleshooting
 
-- **The Seneca fallback quote shows:** the month has no file in `content/quotes/`, or the browser could not reach the site.
+- **The Seneca fallback quote shows:** the date is missing from its file in `content/quotes/`, or the browser could not reach the site.
 - **A quote change is not live:** the change is merged but not deployed. Quote answers are also cached for five minutes.

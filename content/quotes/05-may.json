@@ -1,0 +1,188 @@
+{
+  "01": {
+    "text": "A large part of goodness is the wish to become good.",
+    "source": "Seneca, Letters 34.3",
+    "question": "What good quality do you most wish were yours?",
+    "virtue": "wisdom"
+  },
+  "02": {
+    "text": "The foundation of justice is good faith, which means standing by what we have said and agreed.",
+    "source": "Cicero, On Duties 1.23",
+    "question": "Which promise needs your attention today?",
+    "virtue": "justice"
+  },
+  "03": {
+    "text": "The beginning and the foundation of self-control lie in how we eat and drink.",
+    "source": "Musonius Rufus, Lectures 18",
+    "question": "What would one mindful meal look like today?",
+    "virtue": "temperance"
+  },
+  "04": {
+    "text": "Life is divided into three times: what was, what is, and what will be. What we are doing is brief, what we will do is in doubt, and what we have done is certain.",
+    "source": "Seneca, On the Shortness of Life 10.2",
+    "question": "What have you already done that nothing can undo?",
+    "virtue": "wisdom"
+  },
+  "05": {
+    "text": "Think of yourself as already dead, your life lived. Now take what is left as extra, and live it as nature asks.",
+    "source": "Marcus Aurelius, Meditations 7.56",
+    "question": "What would you do with a day you were never owed?",
+    "virtue": "courage"
+  },
+  "06": {
+    "text": "When you have lost a friend, let your eyes be neither dry nor flooded. We may weep, but we must not wail.",
+    "source": "Seneca, Letters 63.1",
+    "question": "How do you want to carry a loss you still feel?",
+    "virtue": "temperance"
+  },
+  "07": {
+    "text": "When I see someone who is anxious, I ask: what does this person want? If they did not want something that is not up to them, how could they still be anxious?",
+    "source": "Epictetus, Discourses 2.13",
+    "question": "What do you want that is making you nervous?",
+    "virtue": "wisdom"
+  },
+  "08": {
+    "text": "Constant misfortune has this one good in it: those it always torments, it toughens in the end.",
+    "source": "Seneca, Consolation to Helvia 2.3",
+    "question": "What can you carry now that once would have flattened you?",
+    "virtue": "courage"
+  },
+  "09": {
+    "text": "From my mother: reverence, generosity, and holding back not only from doing wrong but even from the thought of it.",
+    "source": "Marcus Aurelius, Meditations 1.3",
+    "question": "What did you learn from the person who raised you?",
+    "virtue": "justice"
+  },
+  "10": {
+    "text": "For greed, nothing is enough. For nature, even a little is enough.",
+    "source": "Seneca, Consolation to Helvia 10.11",
+    "question": "Which of your wants is nature's, and which is greed's?",
+    "virtue": "temperance"
+  },
+  "11": {
+    "text": "Look within. Let neither the quality nor the worth of anything slip past you.",
+    "source": "Marcus Aurelius, Meditations 6.3",
+    "question": "What have you been looking at without seeing?",
+    "virtue": "wisdom"
+  },
+  "12": {
+    "text": "Whoever becomes a friend because it pays will stop being one because it pays.",
+    "source": "Seneca, Letters 9.9",
+    "question": "Which friendship would you keep if it brought you nothing?",
+    "virtue": "justice"
+  },
+  "13": {
+    "text": "Another prays, \"Let me not lose my child.\" You pray, \"Let me not be afraid of losing him.\"",
+    "source": "Marcus Aurelius, Meditations 9.40",
+    "question": "Which of your wishes could become a wish for courage?",
+    "virtue": "courage"
+  },
+  "14": {
+    "text": "No rest is calm except the rest that reason has settled.",
+    "source": "Seneca, Letters 56.6",
+    "question": "What is keeping you restless even when it is quiet?",
+    "virtue": "temperance"
+  },
+  "15": {
+    "text": "Only the educated are free.",
+    "source": "Epictetus, Discourses 2.1",
+    "question": "What did you learn that set you free from something?",
+    "virtue": "wisdom"
+  },
+  "16": {
+    "text": "It takes a great mind to look past an injury.",
+    "source": "Seneca, On Anger 2.32",
+    "question": "Which small injury is not worth another day?",
+    "virtue": "justice"
+  },
+  "17": {
+    "text": "With each thing you do, stop and ask yourself whether death is terrible because it would take this from you.",
+    "source": "Marcus Aurelius, Meditations 10.29",
+    "question": "Which part of today would you really miss?",
+    "virtue": "courage"
+  },
+  "18": {
+    "text": "Some wise people have called anger a brief madness.",
+    "source": "Seneca, On Anger 1.1",
+    "question": "What did anger last talk you into?",
+    "virtue": "temperance"
+  },
+  "19": {
+    "text": "What am I using my mind for right now?",
+    "source": "Marcus Aurelius, Meditations 5.11",
+    "question": "How do you answer that at this moment?",
+    "virtue": "wisdom"
+  },
+  "20": {
+    "text": "Humanity forbids us to be arrogant toward our companions, and forbids us to be bitter.",
+    "source": "Seneca, Letters 88.30",
+    "question": "Where has your tone been sharper than it needed to be?",
+    "virtue": "justice"
+  },
+  "21": {
+    "text": "Illness gets in the way of the body, but not of the will, unless the will allows it.",
+    "source": "Epictetus, Enchiridion 9",
+    "question": "What can you still choose on a day when your body says no?",
+    "virtue": "courage"
+  },
+  "22": {
+    "text": "The first sign of a settled mind, I think, is that it can stay in one place and keep its own company.",
+    "source": "Seneca, Letters 2.1",
+    "question": "How long can you sit still without reaching for something?",
+    "virtue": "temperance"
+  },
+  "23": {
+    "text": "Time is like a river of things that happen, and its current is violent. No sooner is each thing seen than it has been carried past.",
+    "source": "Marcus Aurelius, Meditations 4.43",
+    "question": "What is passing today that you would like to notice?",
+    "virtue": "wisdom"
+  },
+  "24": {
+    "text": "Expect from others what you have done to others.",
+    "source": "Seneca, Letters 94.43",
+    "question": "What have you been sending out into the world lately?",
+    "virtue": "justice"
+  },
+  "25": {
+    "text": "\"But my nose is running.\" What do you have hands for, then?",
+    "source": "Epictetus, Discourses 1.6",
+    "question": "What are you waiting for someone else to wipe away?",
+    "virtue": "courage"
+  },
+  "26": {
+    "text": "If what you do is honorable, let everyone know it. If it is shameful, what does it matter that no one knows, when you know?",
+    "source": "Seneca, Letters 43.5",
+    "question": "What would you do the same way if everyone could see?",
+    "virtue": "temperance"
+  },
+  "27": {
+    "text": "Today I got out of all my troubles. Or rather, I threw them out, for they were not outside me but within, in my own judgments.",
+    "source": "Marcus Aurelius, Meditations 9.13",
+    "question": "Which trouble could you put out the door today?",
+    "virtue": "wisdom"
+  },
+  "28": {
+    "text": "Spend your time with those who will make you better. Welcome those whom you can make better.",
+    "source": "Seneca, Letters 7.8",
+    "question": "Who makes you better just by being around?",
+    "virtue": "justice"
+  },
+  "29": {
+    "text": "Whatever happens to you, remember to turn to yourself and ask what power you have for dealing with it.",
+    "source": "Epictetus, Enchiridion 10",
+    "question": "Which of your strengths does today's trouble call for?",
+    "virtue": "courage"
+  },
+  "30": {
+    "text": "You must put your life together one act at a time, and be content if each act does its own work as far as it can.",
+    "source": "Marcus Aurelius, Meditations 8.32",
+    "question": "Which single act comes next?",
+    "virtue": "temperance"
+  },
+  "31": {
+    "text": "I had them as though I would lose them. I have lost them as though I have them still.",
+    "source": "Seneca, Letters 63.7",
+    "question": "Who is gone from your life, and still with you?",
+    "virtue": "courage"
+  }
+}

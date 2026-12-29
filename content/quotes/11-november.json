@@ -1,0 +1,182 @@
+{
+  "01": {
+    "text": "Do not dream of what you lack as if it were already yours. Pick out the best of what you have, and think how much you would long for it if it were not there.",
+    "source": "Marcus Aurelius, Meditations 7.27",
+    "question": "What would you miss most if it were gone tomorrow?",
+    "virtue": "temperance"
+  },
+  "02": {
+    "text": "Everyone should have this one aim: that the good of each and the good of all be the same.",
+    "source": "Cicero, On Duties 3.26",
+    "question": "Where do your good and your neighbor's good meet?",
+    "virtue": "justice"
+  },
+  "03": {
+    "text": "It takes a whole life to learn how to live and, what may surprise you more, it takes a whole life to learn how to die.",
+    "source": "Seneca, On the Shortness of Life 7.3",
+    "question": "What is life still trying to teach you?",
+    "virtue": "wisdom"
+  },
+  "04": {
+    "text": "On pain: what cannot be borne carries us off. What lasts can be borne.",
+    "source": "Marcus Aurelius, Meditations 7.33",
+    "question": "What pain has lasted long enough to show you that you can bear it?",
+    "virtue": "courage"
+  },
+  "05": {
+    "text": "Is the world not the common homeland of all human beings?",
+    "source": "Musonius Rufus, Lectures 9",
+    "question": "Where have you felt at home among strangers?",
+    "virtue": "justice"
+  },
+  "06": {
+    "text": "Remembering is one thing. Knowing is another.",
+    "source": "Seneca, Letters 33.8",
+    "question": "What can you recite but not yet use?",
+    "virtue": "wisdom"
+  },
+  "07": {
+    "text": "To nature, which gives everything and takes it back, someone who is wise and modest says: give what you will, take back what you will.",
+    "source": "Marcus Aurelius, Meditations 10.14",
+    "question": "What could you hold with an open hand?",
+    "virtue": "temperance"
+  },
+  "08": {
+    "text": "We were not born for ourselves alone.",
+    "source": "Cicero, On Duties 1.22",
+    "question": "Who is part of the reason you are here?",
+    "virtue": "justice"
+  },
+  "09": {
+    "text": "The world is a small thing, unless it holds something for all the world to wonder about.",
+    "source": "Seneca, Natural Questions 7.30",
+    "question": "What are you curious about today?",
+    "virtue": "wisdom"
+  },
+  "10": {
+    "text": "When the thought of some pleasure strikes you, take care that it does not carry you off. Let the matter wait for you, and give yourself a little delay.",
+    "source": "Epictetus, Enchiridion 34",
+    "question": "Which impulse could you ask to wait ten minutes?",
+    "virtue": "temperance"
+  },
+  "11": {
+    "text": "Courage is the virtue that fights for what is fair.",
+    "source": "The Stoics, in Cicero, On Duties 1.62",
+    "question": "Who has fought for you, and what were they fighting for?",
+    "virtue": "courage"
+  },
+  "12": {
+    "text": "Praise in a person what cannot be taken away or given, what is truly their own.",
+    "source": "Seneca, Letters 41.8",
+    "question": "What would you praise in a friend who had lost everything?",
+    "virtue": "wisdom"
+  },
+  "13": {
+    "text": "First, do nothing at random or without a purpose. Second, let your purpose be nothing other than the common good.",
+    "source": "Marcus Aurelius, Meditations 12.20",
+    "question": "How does today's main task serve anyone else?",
+    "virtue": "justice"
+  },
+  "14": {
+    "text": "Fortune takes away nothing except what it gave. It does not give virtue, and so it does not take it.",
+    "source": "Seneca, On the Firmness of the Wise 5.4",
+    "question": "What do you have that luck did not hand you?",
+    "virtue": "courage"
+  },
+  "15": {
+    "text": "You can be unbeatable if you never enter a contest in which winning is not up to you.",
+    "source": "Epictetus, Enchiridion 19",
+    "question": "Which contest could you simply step out of?",
+    "virtue": "wisdom"
+  },
+  "16": {
+    "text": "Do not wear away what is left of your life in thoughts about other people, unless you are thinking of the common good.",
+    "source": "Marcus Aurelius, Meditations 3.4",
+    "question": "Whose business could you leave alone today?",
+    "virtue": "temperance"
+  },
+  "17": {
+    "text": "Disaster is an opportunity for virtue.",
+    "source": "Seneca, On Providence 4.6",
+    "question": "Which setback is giving you a chance to show some character?",
+    "virtue": "courage"
+  },
+  "18": {
+    "text": "Someone washes in a hurry. Do not say they wash badly. Say they wash in a hurry.",
+    "source": "Epictetus, Enchiridion 45",
+    "question": "Which description of someone could you trim back to the facts?",
+    "virtue": "justice"
+  },
+  "19": {
+    "text": "Leisure without learning is death, a burial for the living.",
+    "source": "Seneca, Letters 82.3",
+    "question": "What would you like to study for no reason but love?",
+    "virtue": "wisdom"
+  },
+  "20": {
+    "text": "Stand up straight. Do not wait to be straightened.",
+    "source": "Marcus Aurelius, Meditations 3.5",
+    "question": "What would you do today without being pushed?",
+    "virtue": "courage"
+  },
+  "21": {
+    "text": "People are tightfisted in guarding what they own, but when it comes to wasting time, they are lavish with the one thing it is honorable to be greedy for.",
+    "source": "Seneca, On the Shortness of Life 3.1",
+    "question": "Who gets your hours that would never get your wallet?",
+    "virtue": "temperance"
+  },
+  "22": {
+    "text": "A good and noble person does not fight with anyone and, as far as possible, does not let anyone else fight either.",
+    "source": "Epictetus, Discourses 4.5",
+    "question": "Which fight could you help to end?",
+    "virtue": "justice"
+  },
+  "23": {
+    "text": "Nothing happens to anyone that they are not fitted by nature to bear.",
+    "source": "Marcus Aurelius, Meditations 5.18",
+    "question": "What are you bearing today that proves this true?",
+    "virtue": "courage"
+  },
+  "24": {
+    "text": "When you are alone, call it peace and freedom. When you are with many people, do not call it a crowd or a nuisance, but a feast and a festival.",
+    "source": "Epictetus, Discourses 1.12",
+    "question": "What would you rename about your day?",
+    "virtue": "wisdom"
+  },
+  "25": {
+    "text": "Whoever receives a kindness gratefully has already paid the first installment on it.",
+    "source": "Seneca, On Benefits 2.22",
+    "question": "What are you grateful for that you have not said out loud?",
+    "virtue": "temperance"
+  },
+  "26": {
+    "text": "Someone else's wrong should be left where it is.",
+    "source": "Marcus Aurelius, Meditations 9.20",
+    "question": "Whose mistake have you been carrying around?",
+    "virtue": "justice"
+  },
+  "27": {
+    "text": "No one can have an untroubled life who thinks too much about making it longer.",
+    "source": "Seneca, Letters 4.4",
+    "question": "Where has caution been costing you the thing it protects?",
+    "virtue": "courage"
+  },
+  "28": {
+    "text": "If someone tells you that a certain person speaks badly of you, do not defend yourself. Answer: \"They must not know my other faults, or they would have mentioned those too.\"",
+    "source": "Epictetus, Enchiridion 33",
+    "question": "Which criticism could you meet with a smile?",
+    "virtue": "temperance"
+  },
+  "29": {
+    "text": "Nothing bad can happen to a good person. Opposites do not mix.",
+    "source": "Seneca, On Providence 2.1",
+    "question": "What happened lately that hurt you without making you worse?",
+    "virtue": "wisdom"
+  },
+  "30": {
+    "text": "A human being's joy is to do what is proper to a human being, and what is proper to a human being is goodwill toward their own kind.",
+    "source": "Marcus Aurelius, Meditations 8.26",
+    "question": "When did kindness last make you happy?",
+    "virtue": "justice"
+  }
+}

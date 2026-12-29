@@ -1,0 +1,188 @@
+{
+  "01": {
+    "text": "The goal is to live in agreement with nature, which is to live by virtue.",
+    "source": "Zeno of Citium, in Diogenes Laertius, Lives 7.87",
+    "question": "Where are you living against your own grain?",
+    "virtue": "wisdom"
+  },
+  "02": {
+    "text": "More things frighten us than harm us, and we suffer more often in imagination than in fact.",
+    "source": "Seneca, Letters 13.4",
+    "question": "What are you dreading that has not happened?",
+    "virtue": "courage"
+  },
+  "03": {
+    "text": "Watch the stars in their courses as if you were running along with them.",
+    "source": "Marcus Aurelius, Meditations 7.47",
+    "question": "When did you last look up on a clear night?",
+    "virtue": "wisdom"
+  },
+  "04": {
+    "text": "Not to be greedy is wealth. Not to be always buying is income.",
+    "source": "Cicero, Stoic Paradoxes 51",
+    "question": "What were you about to buy that you do not need?",
+    "virtue": "temperance"
+  },
+  "05": {
+    "text": "Nothing is so hard and steep that the human mind cannot conquer it.",
+    "source": "Seneca, On Anger 2.12",
+    "question": "Which climb have you been calling impossible?",
+    "virtue": "courage"
+  },
+  "06": {
+    "text": "The cucumber is bitter? Throw it away. There are brambles in the path? Go around them. That is enough. Do not go on to ask, \"Why are there such things in the world?\"",
+    "source": "Marcus Aurelius, Meditations 8.50",
+    "question": "What could you simply walk around today?",
+    "virtue": "wisdom"
+  },
+  "07": {
+    "text": "It is a great person who uses clay dishes as if they were silver, and no less great who uses silver as if it were clay.",
+    "source": "Seneca, Letters 5.6",
+    "question": "What do you own that you could use more lightly?",
+    "virtue": "temperance"
+  },
+  "08": {
+    "text": "What we owe one another is measured, for the most part, by our relationships.",
+    "source": "Epictetus, Enchiridion 30",
+    "question": "Which relationship is asking something of you this week?",
+    "virtue": "justice"
+  },
+  "09": {
+    "text": "A life at ease, never attacked by fortune, is a dead sea.",
+    "source": "Demetrius the Cynic, in Seneca, Letters 67.14",
+    "question": "Where has life been a little too calm?",
+    "virtue": "courage"
+  },
+  "10": {
+    "text": "You are allowed to have no opinion about this, and not to be troubled in your mind.",
+    "source": "Marcus Aurelius, Meditations 6.52",
+    "question": "What could you decline to have an opinion about today?",
+    "virtue": "temperance"
+  },
+  "11": {
+    "text": "We are limbs of one great body. Nature made us family.",
+    "source": "Seneca, Letters 95.52",
+    "question": "Who is hurting somewhere else in the body?",
+    "virtue": "justice"
+  },
+  "12": {
+    "text": "Philosophy begins when we become aware of our own weakness and helplessness in the things that matter.",
+    "source": "Epictetus, Discourses 2.11",
+    "question": "What do you wish you were better at that really matters?",
+    "virtue": "wisdom"
+  },
+  "13": {
+    "text": "Soon you will have forgotten everything. Soon everything will have forgotten you.",
+    "source": "Marcus Aurelius, Meditations 7.21",
+    "question": "What becomes lighter when you remember this?",
+    "virtue": "courage"
+  },
+  "14": {
+    "text": "Philosophy asks for simplicity, not for punishment.",
+    "source": "Seneca, Letters 5.5",
+    "question": "What could you simplify without making it a hardship?",
+    "virtue": "temperance"
+  },
+  "15": {
+    "text": "Take your delight and your rest in one thing: in going from one act for the common good to another, with God in mind.",
+    "source": "Marcus Aurelius, Meditations 6.7",
+    "question": "What is the next good act within reach?",
+    "virtue": "justice"
+  },
+  "16": {
+    "text": "Wild animals run from the dangers they see, and once they have escaped they are at ease. We are tormented by what is coming and by what is past.",
+    "source": "Seneca, Letters 5.9",
+    "question": "Which danger is already over?",
+    "virtue": "wisdom"
+  },
+  "17": {
+    "text": "If you drink only water, do not say on every occasion that you drink only water.",
+    "source": "Epictetus, Enchiridion 47",
+    "question": "What good habit could you keep to yourself?",
+    "virtue": "temperance"
+  },
+  "18": {
+    "text": "Little time is left to you. Live as if you were on a mountain.",
+    "source": "Marcus Aurelius, Meditations 10.15",
+    "question": "What looks different when you see your day from high up?",
+    "virtue": "courage"
+  },
+  "19": {
+    "text": "The most ungrateful person of all is the one who has forgotten.",
+    "source": "Seneca, On Benefits 3.1",
+    "question": "Whose kindness have you almost forgotten?",
+    "virtue": "justice"
+  },
+  "20": {
+    "text": "What, then, can see us safely through? One thing and one thing only: philosophy.",
+    "source": "Marcus Aurelius, Meditations 2.17",
+    "question": "What has seen you safely through before?",
+    "virtue": "wisdom"
+  },
+  "21": {
+    "text": "Drunkenness is nothing but madness by choice.",
+    "source": "Seneca, Letters 83.18",
+    "question": "What do you reach for when you would rather not think?",
+    "virtue": "temperance"
+  },
+  "22": {
+    "text": "Only consider at what price you sell your own integrity. Whatever you do, do not sell it cheap.",
+    "source": "Epictetus, Discourses 1.2",
+    "question": "What have you been asked to trade away for too little?",
+    "virtue": "courage"
+  },
+  "23": {
+    "text": "We keep other people's faults before our eyes, and our own behind our backs.",
+    "source": "Seneca, On Anger 2.28",
+    "question": "What would someone standing behind you see?",
+    "virtue": "justice"
+  },
+  "24": {
+    "text": "A fortunate person is one who has given themselves a good fortune, and good fortune is a good turn of mind, good impulses, good actions.",
+    "source": "Marcus Aurelius, Meditations 5.36",
+    "question": "Which piece of good luck could you give yourself today?",
+    "virtue": "wisdom"
+  },
+  "25": {
+    "text": "Let us say what we feel, and feel what we say. Let our words match our lives.",
+    "source": "Seneca, Letters 75.4",
+    "question": "Where do your words and your life not match yet?",
+    "virtue": "temperance"
+  },
+  "26": {
+    "text": "Women have received from the gods the same reason as men.",
+    "source": "Musonius Rufus, Lectures 3",
+    "question": "Whose reasoning have you been slow to hear?",
+    "virtue": "justice"
+  },
+  "27": {
+    "text": "Do not be disgusted, do not give up, do not lose patience if you do not always manage to act on right principles. When you are knocked off course, come back again.",
+    "source": "Marcus Aurelius, Meditations 5.9",
+    "question": "Where do you need to come back and start again?",
+    "virtue": "courage"
+  },
+  "28": {
+    "text": "Do not think someone has lived long because of gray hair or wrinkles. They have not lived long. They have only existed long.",
+    "source": "Seneca, On the Shortness of Life 7.10",
+    "question": "When did you last feel that you were living, and not just existing?",
+    "virtue": "wisdom"
+  },
+  "29": {
+    "text": "Will you not bear with your own brother, who has God for his forefather, and who was born, like a son, from the same seed as you?",
+    "source": "Epictetus, Discourses 1.13",
+    "question": "Who would you treat differently if you saw them as family?",
+    "virtue": "justice"
+  },
+  "30": {
+    "text": "It is ridiculous not to run from your own faults, which is possible, but to run from the faults of others, which is impossible.",
+    "source": "Marcus Aurelius, Meditations 7.71",
+    "question": "Which fault within reach could you work on instead?",
+    "virtue": "temperance"
+  },
+  "31": {
+    "text": "If you want to make progress, put up with seeming foolish and simple in outward things.",
+    "source": "Epictetus, Enchiridion 13",
+    "question": "What are you willing to look foolish for?",
+    "virtue": "courage"
+  }
+}

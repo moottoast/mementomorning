@@ -1,4 +1,172 @@
 {
+  "01": {
+    "text": "People do not understand how great an income thrift is.",
+    "source": "Cicero, Stoic Paradoxes 49",
+    "question": "What could you go without and not miss?",
+    "virtue": "temperance"
+  },
+  "02": {
+    "text": "What is left but to enjoy living, joining one good thing to another so that not even the smallest gap is left between?",
+    "source": "Marcus Aurelius, Meditations 12.29",
+    "question": "Which good thing will you join to the last one?",
+    "virtue": "wisdom"
+  },
+  "03": {
+    "text": "I want to be the purple, that small and shining thread that makes the rest look fine and beautiful.",
+    "source": "Epictetus, Discourses 1.2",
+    "question": "Where could you stand out by being better rather than louder?",
+    "virtue": "courage"
+  },
+  "04": {
+    "text": "Only someone mad looks for a fig in winter.",
+    "source": "Marcus Aurelius, Meditations 11.33",
+    "question": "What are you demanding out of season?",
+    "virtue": "temperance"
+  },
+  "05": {
+    "text": "A mind that is anxious about the future is a disaster, miserable before its miseries.",
+    "source": "Seneca, Letters 98.6",
+    "question": "What is fine right now, before you look ahead?",
+    "virtue": "wisdom"
+  },
+  "06": {
+    "text": "Let it make no difference to you whether you are cold or warm, if you are doing what you should.",
+    "source": "Marcus Aurelius, Meditations 6.2",
+    "question": "What would you do today if comfort were not a factor?",
+    "virtue": "courage"
+  },
+  "07": {
+    "text": "Nature is enough for what nature asks.",
+    "source": "Seneca, Letters 90.19",
+    "question": "What do you already have that covers what you need?",
+    "virtue": "temperance"
+  },
+  "08": {
+    "text": "See that you give yourself the gift of this present time.",
+    "source": "Marcus Aurelius, Meditations 8.44",
+    "question": "What would it mean to unwrap this hour?",
+    "virtue": "wisdom"
+  },
+  "09": {
+    "text": "Think of someone as loyal, and you will make them loyal.",
+    "source": "Seneca, Letters 3.3",
+    "question": "Who could you trust a little sooner?",
+    "virtue": "justice"
+  },
+  "10": {
+    "text": "If you do not want to be quick to anger, do not feed the habit. First keep calm, and then count the days on which you were not angry.",
+    "source": "Epictetus, Discourses 2.18",
+    "question": "What number could today be in that count?",
+    "virtue": "temperance"
+  },
+  "11": {
+    "text": "The right way to take hold of a philosopher is by the ears. So persuade me, and lead me by those.",
+    "source": "Zeno of Citium, in Diogenes Laertius, Lives 7.24",
+    "question": "What was the last argument that really moved you?",
+    "virtue": "wisdom"
+  },
+  "12": {
+    "text": "Virtue is closed to no one. It is open to all, admits all and invites all: the freeborn, the freed, the enslaved, kings and exiles.",
+    "source": "Seneca, On Benefits 3.18",
+    "question": "Who have you quietly counted out?",
+    "virtue": "justice"
+  },
+  "13": {
+    "text": "I must die. Must I die groaning too?",
+    "source": "Epictetus, Discourses 1.1",
+    "question": "What have you been groaning about that you could simply do?",
+    "virtue": "courage"
+  },
+  "14": {
+    "text": "Always give it time. The days bring truth to light.",
+    "source": "Seneca, On Anger 2.22",
+    "question": "What are you judging too soon?",
+    "virtue": "wisdom"
+  },
+  "15": {
+    "text": "When someone else's cup is broken, we are ready to say, \"These things happen.\" So when your own is broken, be just as you were when it was theirs.",
+    "source": "Epictetus, Enchiridion 26",
+    "question": "What would you say about your trouble if it were a stranger's?",
+    "virtue": "temperance"
+  },
+  "16": {
+    "text": "Those who stand in your way as you follow right reason cannot turn you from doing right. Do not let them knock you out of your goodwill toward them either.",
+    "source": "Marcus Aurelius, Meditations 11.9",
+    "question": "Who opposes you, and can you keep your goodwill toward them?",
+    "virtue": "courage"
+  },
+  "17": {
+    "text": "Above all, we must not follow the flock ahead of us like sheep, going not where we should go but where everyone is going.",
+    "source": "Seneca, On the Happy Life 1.3",
+    "question": "Where are you going only because everyone is going there?",
+    "virtue": "wisdom"
+  },
+  "18": {
+    "text": "A little oil is spilled, a little wine is stolen. Say to yourself: this is the price of a calm and quiet mind.",
+    "source": "Epictetus, Enchiridion 12",
+    "question": "Which small loss is worth the price of staying calm?",
+    "virtue": "temperance"
+  },
+  "19": {
+    "text": "Those who rule more gently are better obeyed.",
+    "source": "Seneca, On Mercy 1.24",
+    "question": "Where could you lead with a lighter hand?",
+    "virtue": "justice"
+  },
+  "20": {
+    "text": "Never say of anything, \"I have lost it.\" Say, \"I have given it back.\"",
+    "source": "Epictetus, Enchiridion 11",
+    "question": "What have you given back that you once called lost?",
+    "virtue": "courage"
+  },
+  "21": {
+    "text": "The light of a lamp shines until it is put out, and does not lose its brightness. Will the truth in you, and the justice, and the self-control, go out before you do?",
+    "source": "Marcus Aurelius, Meditations 12.15",
+    "question": "What light do you want to keep burning through the dark?",
+    "virtue": "justice"
+  },
+  "22": {
+    "text": "We take our habits from the people we live with.",
+    "source": "Seneca, On Anger 3.8",
+    "question": "Whose habits have you picked up, for better or worse?",
+    "virtue": "wisdom"
+  },
+  "23": {
+    "text": "A bright fire makes flame and light out of whatever you throw on it.",
+    "source": "Marcus Aurelius, Meditations 10.31",
+    "question": "What could you burn as fuel today?",
+    "virtue": "courage"
+  },
+  "24": {
+    "text": "How much finer it is to do good to many people than to live in luxury. How much nobler to spend on human beings than on wood and stone.",
+    "source": "Musonius Rufus, Lectures 19",
+    "question": "Who could you spend a little on today?",
+    "virtue": "justice"
+  },
+  "25": {
+    "text": "Love the human race. Follow God.",
+    "source": "Marcus Aurelius, Meditations 7.31",
+    "question": "How will you love the people in front of you today?",
+    "virtue": "justice"
+  },
+  "26": {
+    "text": "A crowd of books weighs a learner down and does not teach.",
+    "source": "Seneca, On Tranquility of Mind 9.4",
+    "question": "Which one book deserves your time right now?",
+    "virtue": "temperance"
+  },
+  "27": {
+    "text": "Materials are neither good nor bad, but the use we make of them is never a matter of indifference.",
+    "source": "Epictetus, Discourses 2.5",
+    "question": "What have you been handed today, and how will you use it?",
+    "virtue": "wisdom"
+  },
+  "28": {
+    "text": "Go, then, gracefully, for the one who lets you go is gracious too.",
+    "source": "Marcus Aurelius, Meditations 12.36",
+    "question": "What could you bring to a graceful close this week?",
+    "virtue": "courage"
+  },
   "29": {
     "text": "Everything else belongs to others, Lucilius. Only time is ours.",
     "source": "Seneca, Letters 1.3",
