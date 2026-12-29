@@ -9,7 +9,7 @@ Memento Morning serves a single stoic quote each day — no feeds, no archives, 
 ## Tech Stack
 
 - **Frontend:** React, Vite, Tailwind CSS v4
-- **Data:** Cloudflare D1 (SQLite)
+- **Quotes:** JSON files in [`content/quotes/`](content/quotes)
 - **Icons:** Phosphor Icons (light weight)
 - **Hosting:** Cloudflare Workers
 
@@ -37,23 +37,16 @@ A Cloudflare account is only needed to deploy.
 
 ```bash
 npm install
-npm run db:migrate
 ```
 
-This creates a local D1 database from [`migrations/`](migrations/), with no quotes in it. The site shows a fallback quote until you [import some](docs/importing-quotes.md).
+### Quotes
 
-### Content Development
-
-The [`content/`](content/) folder is the working space for drafting and reviewing quotes before import. It includes a [Content Guide](content/CONTENT-GUIDE.md) with schema rules, quality standards, and coverage goals, plus an [Agent Prompts](content/AGENT-PROMPTS.md) reference for using AI agents to help develop content at scale.
-
-### Importing Quotes
-
-See the [Importing Quotes Guide](docs/importing-quotes.md) for instructions on loading finalized content from CSV files into D1.
+Each month is one file in [`content/quotes/`](content/quotes). The [Content Guide](content/CONTENT-GUIDE.md) covers the format, sources and quality standards.
 
 ### Development
 
 ```bash
-npm run dev:api   # quote API on port 8787
+npm run dev:api   # quotes, on port 8787 (run "npm run build" once first)
 npm run dev       # site with hot reload, in a second terminal
 ```
 
@@ -83,9 +76,9 @@ After preview starts, verify:
 
 ## How It Works
 
-The app determines the visitor's local date, then asks the Worker for the most recent quote matching that month and day. This allows year-over-year rotation — add quotes for 2027 and they'll automatically take priority over 2026 entries for the same dates.
+The Worker picks the quote for the visitor's date, using the time zone Cloudflare gives for the connection, and sends it with the page. In the browser, the app checks the date against the visitor's own clock and fetches another quote if they differ, or when a new day starts in an open tab.
 
-If no quote exists for today, a fallback quote from Seneca is displayed.
+Quotes repeat every year. A day with no quote shows a fallback from Seneca.
 
 ## Content Model
 
@@ -93,9 +86,9 @@ Each daily entry has four fields:
 
 | Field | Description |
 |-------|-------------|
-| `quote_text` | The stoic quote |
-| `attribution` | Source (e.g., "Marcus Aurelius, Meditations V.16") |
-| `reflection` | A prompt connecting the quote to daily life |
+| `text` | The stoic quote |
+| `source` | Author, work and passage (e.g., "Marcus Aurelius, Meditations 5.16") |
+| `question` | A prompt connecting the quote to daily life |
 | `virtue` | One of: `wisdom`, `courage`, `justice`, `temperance` |
 
 ## License

@@ -196,9 +196,8 @@ export function FaqPage() {
 
       <Section title="How often are quotes updated?">
         <p>
-          The app looks up the quote for the visitor&apos;s current local month
-          and day. Content can be expanded over time, and newer entries can take
-          priority for the same calendar date.
+          Every day, at midnight in the visitor&apos;s own time zone. Each
+          calendar date has its own quote, so a quote comes back a year later.
         </p>
       </Section>
 
@@ -311,19 +310,19 @@ export function PrivacyPage() {
 
       <Section title="Services the app loads">
         <p>
-          Memento Morning loads the front-end application and the daily quote
-          from Cloudflare, which hosts the site and its database, and the Inter
-          font from Google Fonts. Those providers may process standard technical
-          information, such as IP address, browser details, request time, and the
-          requested URL, to deliver their services and maintain security.
+          Everything the site loads, including its font, comes from Cloudflare,
+          which hosts it. Cloudflare may process standard technical information,
+          such as IP address, browser details, request time, and the requested
+          URL, to deliver the site and maintain security.
         </p>
       </Section>
 
       <Section title="Local date">
         <p>
-          The app uses the visitor&apos;s browser date to request the quote for
-          the current month and day. That date is used for content selection; it
-          is not used to create an account or user profile.
+          The site uses the time zone Cloudflare estimates from the
+          visitor&apos;s connection to choose the quote for the day. If the date
+          in the browser is different, the site uses that date instead. Neither is
+          used to create an account or user profile.
         </p>
       </Section>
 

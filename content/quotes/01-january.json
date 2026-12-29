@@ -1,0 +1,188 @@
+{
+  "01": {
+    "text": "How much longer will you wait to hold yourself worthy of the best, and in nothing go against what reason decides?",
+    "source": "Epictetus, Enchiridion 51",
+    "question": "What have you been putting off that you could begin today?",
+    "virtue": "courage"
+  },
+  "02": {
+    "text": "To be everywhere is to be nowhere.",
+    "source": "Seneca, Letters 2.2",
+    "question": "What one thing deserves your whole attention today?",
+    "virtue": "wisdom"
+  },
+  "03": {
+    "text": "Well-being comes little by little, yet it is no little thing.",
+    "source": "Zeno of Citium, in Diogenes Laertius, Lives 7.26",
+    "question": "What small habit is worth repeating tomorrow?",
+    "virtue": "temperance"
+  },
+  "04": {
+    "text": "At dawn, when it is hard to get up, have this thought ready: I am getting up to do the work of a human being.",
+    "source": "Marcus Aurelius, Meditations 5.1",
+    "question": "What work is worth getting out of bed for this morning?",
+    "virtue": "temperance"
+  },
+  "05": {
+    "text": "You must live for someone else if you want to live for yourself.",
+    "source": "Seneca, Letters 48.2",
+    "question": "Who could use some of your time today?",
+    "virtue": "justice"
+  },
+  "06": {
+    "text": "It is hardship that shows who a person is. So when trouble comes, remember that God, like a trainer, has matched you with a tough young sparring partner.",
+    "source": "Epictetus, Discourses 1.24",
+    "question": "What is your current difficulty training you to do?",
+    "virtue": "courage"
+  },
+  "07": {
+    "text": "Your mind will become like the things you often think about, for the soul is dyed by its thoughts.",
+    "source": "Marcus Aurelius, Meditations 5.16",
+    "question": "Which thought have you been returning to, and what color is it leaving?",
+    "virtue": "wisdom"
+  },
+  "08": {
+    "text": "I will begin to speak when what I have to say is not better left unsaid.",
+    "source": "Cato the Younger, in Plutarch, Cato the Younger 4",
+    "question": "What could you leave unsaid today without losing anything?",
+    "virtue": "temperance"
+  },
+  "09": {
+    "text": "What does not benefit the hive does not benefit the bee.",
+    "source": "Marcus Aurelius, Meditations 6.54",
+    "question": "Which of your plans today also helps the people around you?",
+    "virtue": "justice"
+  },
+  "10": {
+    "text": "I judge you unfortunate for never having been unfortunate. You have passed through life without an opponent. No one will know what you could do, not even you.",
+    "source": "Seneca, On Providence 4.3",
+    "question": "What did a hard time teach you about yourself that an easy one could not?",
+    "virtue": "courage"
+  },
+  "11": {
+    "text": "People are disturbed not by things, but by their judgments about things.",
+    "source": "Epictetus, Enchiridion 5",
+    "question": "What happened, and what did you add to it?",
+    "virtue": "wisdom"
+  },
+  "12": {
+    "text": "It is not the person who has too little who is poor, but the one who craves more.",
+    "source": "Seneca, Letters 2.6",
+    "question": "What do you already have enough of?",
+    "virtue": "temperance"
+  },
+  "13": {
+    "text": "To plot how to bite back whoever bit you, and to return wrong for wrong, is the way of a beast, not a human being.",
+    "source": "Musonius Rufus, Lectures 10",
+    "question": "What would it look like to let one slight go unanswered?",
+    "virtue": "justice"
+  },
+  "14": {
+    "text": "The mind turns every obstacle to its work into an aid. What blocks the task serves the task, and what stands in the road becomes the way forward.",
+    "source": "Marcus Aurelius, Meditations 5.20",
+    "question": "What could the thing in your way make possible?",
+    "virtue": "courage"
+  },
+  "15": {
+    "text": "We do not have too little time. We have lost too much of it.",
+    "source": "Seneca, On the Shortness of Life 1.3",
+    "question": "Where did an hour go yesterday that you would like back today?",
+    "virtue": "wisdom"
+  },
+  "16": {
+    "text": "We have two ears and one mouth so that we may listen more and talk less.",
+    "source": "Zeno of Citium, in Diogenes Laertius, Lives 7.23",
+    "question": "Who could you hear out today without preparing your reply?",
+    "virtue": "temperance"
+  },
+  "17": {
+    "text": "Meanwhile, as long as we draw breath, as long as we are among people, let us practice our humanity.",
+    "source": "Seneca, On Anger 3.43",
+    "question": "Where could you be a little more humane than the situation requires?",
+    "virtue": "justice"
+  },
+  "18": {
+    "text": "Injustice often lies in what a person does not do, not only in what they do.",
+    "source": "Marcus Aurelius, Meditations 9.5",
+    "question": "What wrong have you noticed and left for someone else to address?",
+    "virtue": "justice"
+  },
+  "19": {
+    "text": "The art of living is more like wrestling than dancing: stand ready and unshaken for whatever comes, even what you did not foresee.",
+    "source": "Marcus Aurelius, Meditations 7.61",
+    "question": "How do you want to stand when today does not go as planned?",
+    "virtue": "courage"
+  },
+  "20": {
+    "text": "When you do not know what harbor you are making for, no wind is the right wind.",
+    "source": "Seneca, Letters 71.3",
+    "question": "What are you steering toward this year?",
+    "virtue": "wisdom"
+  },
+  "21": {
+    "text": "The greatest remedy for anger is delay.",
+    "source": "Seneca, On Anger 2.29",
+    "question": "What could wait an hour before you answer it?",
+    "virtue": "temperance"
+  },
+  "22": {
+    "text": "Everything has two handles: one it can be carried by, and one it cannot. If your brother wrongs you, do not take hold of it by the wrong. Take hold of it by this: he is your brother.",
+    "source": "Epictetus, Enchiridion 43",
+    "question": "Which strained relationship could you pick up by its other handle?",
+    "virtue": "justice"
+  },
+  "23": {
+    "text": "Sometimes even to live is an act of courage.",
+    "source": "Seneca, Letters 78.2",
+    "question": "Who do you know that is being brave just by carrying on?",
+    "virtue": "courage"
+  },
+  "24": {
+    "text": "A single day in the life of the learned stretches further than the longest life of the ignorant.",
+    "source": "Posidonius, in Seneca, Letters 78.28",
+    "question": "What would make today feel full rather than merely busy?",
+    "virtue": "wisdom"
+  },
+  "25": {
+    "text": "Most of what we say and do is unnecessary. Cut it away, and you will have more time and more calm.",
+    "source": "Marcus Aurelius, Meditations 4.24",
+    "question": "What is one thing on today's list that does not need doing?",
+    "virtue": "temperance"
+  },
+  "26": {
+    "text": "Our fellowship is like an arch of stones, which would fall if they did not hold one another up, and which stands for that very reason.",
+    "source": "Seneca, Letters 95.53",
+    "question": "Who is holding you up, and who is leaning on you?",
+    "virtue": "justice"
+  },
+  "27": {
+    "text": "The fates lead the willing and drag the unwilling.",
+    "source": "Cleanthes, in Seneca, Letters 107.11",
+    "question": "What are you being dragged through that you could choose to walk?",
+    "virtue": "courage"
+  },
+  "28": {
+    "text": "What is the first task of someone who practices philosophy? To throw off conceit. No one can begin to learn what they think they already know.",
+    "source": "Epictetus, Discourses 2.17",
+    "question": "What are you sure of that deserves a second look?",
+    "virtue": "wisdom"
+  },
+  "29": {
+    "text": "If you do something good through hard work, the work passes and the good remains. If you do something shameful for pleasure, the pleasure passes and the shame remains.",
+    "source": "Musonius Rufus, Fragment 51",
+    "question": "Which effort today will you still be glad of next month?",
+    "virtue": "temperance"
+  },
+  "30": {
+    "text": "People exist for one another. So teach them, or bear with them.",
+    "source": "Marcus Aurelius, Meditations 8.59",
+    "question": "Who needs your patience more than your correction today?",
+    "virtue": "justice"
+  },
+  "31": {
+    "text": "As long as you live, keep learning how to live.",
+    "source": "Seneca, Letters 76.3",
+    "question": "What did January teach you that you want to keep?",
+    "virtue": "wisdom"
+  }
+}

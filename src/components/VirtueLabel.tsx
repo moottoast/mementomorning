@@ -1,5 +1,5 @@
 import { Bird, Shield, Scales, Waves } from "@phosphor-icons/react";
-import type { Virtue } from "../types/quote";
+import type { Virtue } from "../quotes/quote";
 
 const virtueIcons: Record<Virtue, React.ElementType> = {
   wisdom: Bird,
