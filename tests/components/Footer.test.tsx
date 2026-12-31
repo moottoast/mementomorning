@@ -11,9 +11,11 @@ describe("Footer", () => {
     );
   });
 
-  it("renders the creator credit", () => {
+  it("links the creator credit to their site", () => {
     render(<Footer />);
-    expect(screen.getByText(/13 Guys Named Ed/)).toBeInTheDocument();
+    expect(
+      screen.getByRole("link", { name: "13 Guys Named Ed" })
+    ).toHaveAttribute("href", "https://13gne.com");
   });
 
   it("mentions Clearwater, Florida", () => {
