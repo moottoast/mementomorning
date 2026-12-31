@@ -30,8 +30,16 @@ export function Footer() {
         </a>
       </nav>
       <p>
-        Made with ♥ by 13 Guys Named Ed in
-        sunny Clearwater, Florida
+        Made with ♥ by{" "}
+        <a
+          className="underline decoration-1 underline-offset-4 hover:text-primary"
+          href="https://13gne.com"
+          rel="noreferrer"
+          target="_blank"
+        >
+          13 Guys Named Ed
+        </a>{" "}
+        in sunny Clearwater, Florida
       </p>
     </footer>
   );

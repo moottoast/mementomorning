@@ -56,6 +56,20 @@ export function AboutPage() {
         </p>
       </Section>
 
+      <Section title="Where the idea came from">
+        <p>
+          The inspiration for this project came from <cite>The Daily Stoic</cite>{" "}
+          by Ryan Holiday and Stephen Hanselman. I keep a hardback copy on my
+          desk and have spent a couple of years with it. It has improved my
+          ability to reflect daily on the virtues I&apos;d like to live up to,
+          and I wanted a similar digital experience.
+        </p>
+        <p>
+          My thanks to them both. Memento Morning is an independent project and
+          is not affiliated with the book or its authors.
+        </p>
+      </Section>
+
       <Section title="Who it is for">
         <p>
           The site is for people who want a brief daily practice grounded in
