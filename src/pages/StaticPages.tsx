@@ -82,7 +82,7 @@ export function AboutPage() {
         <p>
           Each entry pairs a quote with a virtue label and a plain reflection
           prompt. The goal is not to collect inspiration, but to make a little
-          room for attention, judgment, courage, restraint, and care.
+          room for wisdom, courage, justice, and temperance.
         </p>
         <p>
           You can start with{" "}
